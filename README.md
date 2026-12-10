@@ -22,8 +22,7 @@
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
-<a name="english"></a>
-## English
+<h2 id="english">English</h2>
 
 ### What you get
 
@@ -115,10 +114,9 @@ Known SHA-256 values:
 
 ---
 
-<a name="arabic"></a>
 <div dir="rtl">
 
-## العربية
+<h2 id="arabic">العربية</h2>
 
 ### ما الذي تحصل عليه
 

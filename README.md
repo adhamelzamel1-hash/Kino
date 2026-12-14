@@ -1,24 +1,24 @@
 # Kino Stream · كينو ستريم
 
-**A free IPTV player for Windows and Android TV — live channels, movies, series, downloads, subtitles, and Chromecast from the PC app.**
+**A free IPTV player for Windows, Android TV and phones — live channels, movies, series, downloads, subtitles, and Chromecast from the PC app.**
 
-**مشغّل IPTV مجاني لويندوز وأندرويد تي في — بث مباشر، أفلام، مسلسلات، تحميل، ترجمة، وبث إلى Chromecast من تطبيق الكمبيوتر.**
+**مشغّل IPTV مجاني لويندوز وأندرويد تي في والهواتف — بث مباشر، أفلام، مسلسلات، تحميل، ترجمة، وبث إلى Chromecast من تطبيق الكمبيوتر.**
 
 [English](#english) · [العربية](#arabic) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
 
-| Windows PC | Android TV / Google TV |
-|:---:|:---:|
-| [![Kino on Windows](screenshots/pc-movies.png)](screenshots/pc-movies.png) | [![Kino on Android TV](screenshots/tv-main.png)](screenshots/tv-main.png) |
-| Movies library | Main menu |
+| Windows PC | Android TV / Google TV | Phone layout |
+|:---:|:---:|:---:|
+| [![Kino on Windows](screenshots/pc-movies.png)](screenshots/pc-movies.png) | [![Kino on Android TV](screenshots/tv-main.png)](screenshots/tv-main.png) | [![Kino phone layout](screenshots/phone-home-landscape.png)](screenshots/phone-home-landscape.png) |
+| Movies library | Main menu | Phone layout |
 
 ## Download · التحميل
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.5.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.1/Kino-Windows-1.5.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+** | [Kino-TV-2.1.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.1/Kino-TV-2.1.apk) | ~11 MB. Works on Google TV / Android TV with a D-pad remote. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.5.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.2/Kino-Windows-1.5.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+ / phone** | [Kino-TV-2.2.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.2/Kino-TV-2.2.apk) | ~11 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.1/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.1)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.2/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.2)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -29,6 +29,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 - **Live TV** with provider groups, search, favourites, recent channels, and fast channel switching.
 - **TV guide** from the provider's XMLTV feed: the current programme and progress on every live channel, plus NOW / next on Windows and Android TV.
 - **Instant search** across channels, movies, and series — results appear while you type, no need to press a button.
+- **Phone layout** on Android: choose **Settings → Screen layout → Phone layout** for a full touch interface in portrait or landscape, with a bottom tab bar, an immersive fullscreen player, swipe up/down for volume (right side) and brightness (left side), and double-tap the left/right half to skip −10 s / +10 s. TV layout stays the default.
 - **Movies and series** with recently added rows, episode lists, and a player shortcut back to the series.
 - **Continue watching per section** on Android TV: a Movies list and a Series list in the sidebar, with press-and-hold to remove an item.
 - **Resume from the series page**: the detail screen offers "Resume Sx Ey" for your last-watched episode and pre-selects that season.
@@ -36,7 +37,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 - **Subtitles** with optional automatic search, plus a filter for titles that have Arabic subtitles.
 - **Chromecast from Windows** for live HLS and on-demand playback, with queue and status controls.
 - **New-episode alerts** for series you follow.
-- **Arabic and English interface** on Android TV; colour themes on Windows.
+- **Arabic and English interface** on Android; colour themes on Windows.
 - **Built-in updates** from GitHub in both apps.
 - **On-device credentials** with no telemetry, analytics, or ads.
 
@@ -49,20 +50,21 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 
 No installer or administrator rights are needed. Windows credentials are encrypted with Windows DPAPI for your user account.
 
-### Install on Android TV / Google TV
+### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.1.apk` to the TV (USB drive, phone, or a downloader app).
-2. Open the APK on the TV and allow **Install unknown apps** for the file manager or browser you use.
+1. Copy `Kino-TV-2.2.apk` to the device (USB drive, phone, or a downloader app).
+2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
-4. When Kino offers an update later, allow Kino itself under **Install unknown apps**, then tap **Download update** again.
+4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
+5. When Kino offers an update later, allow Kino itself under **Install unknown apps**, then tap **Download update** again.
 
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.1.apk
+adb install -r Kino-TV-2.2.apk
 ```
 
-The TV app downloads updates itself — no browser is needed on the TV.
+The Android app downloads updates itself — no browser is needed on the device.
 
 ### Updates
 
@@ -83,7 +85,7 @@ Both apps check the latest GitHub release:
 
 - An active Xtream Codes account or an M3U playlist URL. EPG is optional.
 - Windows 10 or 11, 64-bit.
-- Android TV / Google TV on Android 9 or newer, with a remote.
+- Android 9 or newer: Android TV / Google TV with a remote, or a phone / tablet using Phone layout.
 - An internet connection.
 
 ### Screenshots
@@ -104,17 +106,31 @@ Both apps check the latest GitHub release:
 |:---:|:---:|:---:|
 | [![Movies on Android TV](screenshots/tv-movies.png)](screenshots/tv-movies.png) | [![Series on Android TV](screenshots/tv-series.png)](screenshots/tv-series.png) | [![Search on Android TV](screenshots/tv-search.png)](screenshots/tv-search.png) |
 
+**Phone layout**
+
+| Home | Live TV | Movies |
+|:---:|:---:|:---:|
+| [![Phone home](screenshots/phone-home.png)](screenshots/phone-home.png) | [![Phone Live TV](screenshots/phone-live.png)](screenshots/phone-live.png) | [![Phone Movies](screenshots/phone-movies.png)](screenshots/phone-movies.png) |
+
+| Screen layout setting | Landscape home | Landscape detail |
+|:---:|:---:|:---:|
+| [![Phone screen layout setting](screenshots/phone-settings-layout.png)](screenshots/phone-settings-layout.png) | [![Phone landscape home](screenshots/phone-home-landscape.png)](screenshots/phone-home-landscape.png) | [![Phone landscape detail](screenshots/phone-detail-landscape.png)](screenshots/phone-detail-landscape.png) |
+
+[![Phone fullscreen player](screenshots/phone-player-landscape.png)](screenshots/phone-player-landscape.png)
+
+*Phone layout: fullscreen player with immersive controls in landscape.*
+
 ### Verify the download (optional)
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.5.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.1.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.2.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
 - `Kino-Windows-1.5.zip` — `ce3e545185b2312594540cb723bcb7ecd8514896bccb35183d223877d2c61b84`
-- `Kino-TV-2.1.apk` — `c1bfa04058444b155734a6544db4358254a8ca884e67bd7e45917d72ef5a5bcf`
+- `Kino-TV-2.2.apk` — `9b80e5a3a72ed683060c7316ace70d670edc634985de651abc4e8f8f7b102bc6`
 
 ---
 
@@ -127,6 +143,7 @@ Known SHA-256 values:
 - **بث مباشر** مع مجموعات المزوّد، والبحث، والمفضلة، والقنوات الأخيرة، وتنقّل سريع بين القنوات.
 - **دليل البرامج** من ملف XMLTV الخاص بالمزوّد: البرنامج الحالي ونسبة تقدّمه على كل قناة مباشرة، مع NOW / التالي على ويندوز وأندرويد تي في.
 - **بحث فوري** أثناء الكتابة عبر القنوات والأفلام والمسلسلات — تظهر النتائج تلقائيًا دون الحاجة إلى زر بحث.
+- **واجهة الهاتف** على أندرويد: اختر **الإعدادات ← Screen layout ← Phone layout** للحصول على واجهة لمس كاملة في الوضع الطولي أو الأفقي، مع شريط تبويبات سفلي، ومشغّل ملء الشاشة، والسحب لأعلى/لأسفل على الجانب الأيمن للصوت وعلى الجانب الأيسر للسطوع، والضغط المزدوج على نصف الشاشة الأيسر/الأيمن للتقديم أو التأخير 10 ثوانٍ. يبقى تخطيط التلفزيون هو الافتراضي.
 - **أفلام ومسلسلات** مع صفوف «أُضيف حديثًا»، وقوائم الحلقات، وزر من المشغّل للعودة إلى صفحة المسلسل.
 - **متابعة المشاهدة لكل قسم** على أندرويد تي في: قائمة للأفلام وقائمة للمسلسلات في الشريط الجانبي، مع الضغط المطوّل على زر OK لإزالة أي عنصر.
 - **الاستئناف من صفحة المسلسل**: تعرض صفحة التفاصيل زر «استئناف Sx Ey» لآخر حلقة شاهدتها وتختار الموسم تلقائيًا.
@@ -134,7 +151,7 @@ Known SHA-256 values:
 - **ترجمة** مع بحث تلقائي اختياري، وفلتر للعناوين التي تحتوي على ترجمة عربية.
 - **البث إلى Chromecast من تطبيق ويندوز** للبث المباشر والأفلام والمسلسلات، مع التحكم في قائمة التشغيل وحالة البث.
 - **تنبيهات الحلقات الجديدة** للمسلسلات التي تتابعها.
-- **واجهة عربية وإنجليزية** على أندرويد تي في، وثيمات ألوان على ويندوز.
+- **واجهة عربية وإنجليزية** على أندرويد، وثيمات ألوان على ويندوز.
 - **تحديثات مدمجة** من GitHub في التطبيقين.
 - **بيانات الاعتماد على جهازك فقط**، بدون إعلانات أو تتبّع.
 
@@ -147,20 +164,21 @@ Known SHA-256 values:
 
 لا يحتاج التطبيق إلى تثبيت أو صلاحيات مدير. بيانات الدخول مشفّرة على ويندوز بحساب المستخدم عبر DPAPI.
 
-### التثبيت على أندرويد تي في / جوجل تي في
+### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.1.apk` إلى التلفزيون (فلاشة USB أو هاتف أو تطبيق تنزيل).
-2. افتح ملف APK على التلفزيون، واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
+1. انسخ `Kino-TV-2.2.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
-4. عند ظهور تحديث لاحقًا، اسمح لكينو نفسه ضمن **تثبيت تطبيقات غير معروفة**، ثم اضغط **Download update** مرة أخرى.
+4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
+5. عند ظهور تحديث لاحقًا، اسمح لكينو نفسه ضمن **تثبيت تطبيقات غير معروفة**، ثم اضغط **Download update** مرة أخرى.
 
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.1.apk
+adb install -r Kino-TV-2.2.apk
 ```
 
-تطبيق التلفزيون ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على التلفزيون.
+تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
 
 ### التحديثات
 
@@ -181,7 +199,7 @@ adb install -r Kino-TV-2.1.apk
 
 - حساب Xtream Codes نشط أو رابط قائمة M3U. ملف EPG اختياري.
 - ويندوز 10 أو 11 بنسخة 64-bit.
-- أندرويد تي في / جوجل تي في بإصدار أندرويد 9 أو أحدث، مع ريموت.
+- أندرويد 9 أو أحدث: أندرويد تي في / جوجل تي في مع ريموت، أو هاتف / جهاز لوحي باستخدام Phone layout.
 - اتصال بالإنترنت.
 
 ### لقطات الشاشة
@@ -202,20 +220,34 @@ adb install -r Kino-TV-2.1.apk
 |:---:|:---:|:---:|
 | [![الأفلام على التلفزيون](screenshots/tv-movies.png)](screenshots/tv-movies.png) | [![المسلسلات على التلفزيون](screenshots/tv-series.png)](screenshots/tv-series.png) | [![البحث على التلفزيون](screenshots/tv-search.png)](screenshots/tv-search.png) |
 
+**واجهة الهاتف**
+
+| الرئيسية | البث المباشر | الأفلام |
+|:---:|:---:|:---:|
+| [![الرئيسية على الهاتف](screenshots/phone-home.png)](screenshots/phone-home.png) | [![البث المباشر على الهاتف](screenshots/phone-live.png)](screenshots/phone-live.png) | [![الأفلام على الهاتف](screenshots/phone-movies.png)](screenshots/phone-movies.png) |
+
+| إعداد Screen layout | الرئيسية بالوضع الأفقي | التفاصيل بالوضع الأفقي |
+|:---:|:---:|:---:|
+| [![إعداد Screen layout](screenshots/phone-settings-layout.png)](screenshots/phone-settings-layout.png) | [![الرئيسية بالوضع الأفقي](screenshots/phone-home-landscape.png)](screenshots/phone-home-landscape.png) | [![التفاصيل بالوضع الأفقي](screenshots/phone-detail-landscape.png)](screenshots/phone-detail-landscape.png) |
+
+[![مشغّل الهاتف بملء الشاشة](screenshots/phone-player-landscape.png)](screenshots/phone-player-landscape.png)
+
+*واجهة الهاتف: مشغّل بملء الشاشة مع أدوات تحكم مدمجة في الوضع الأفقي.*
+
 ### التحقق من الملفات (اختياري)
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.5.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.1.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.2.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
 - `Kino-Windows-1.5.zip` — `ce3e545185b2312594540cb723bcb7ecd8514896bccb35183d223877d2c61b84`
-- `Kino-TV-2.1.apk` — `c1bfa04058444b155734a6544db4358254a8ca884e67bd7e45917d72ef5a5bcf`
+- `Kino-TV-2.2.apk` — `9b80e5a3a72ed683060c7316ace70d670edc634985de651abc4e8f8f7b102bc6`
 
 </div>
 
 ---
 
-Version 2.1 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.1) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.2 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.2) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

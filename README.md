@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.4.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v1.4/Kino-Windows-1.4.zip) | ~240 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+** | [Kino-TV-2.0.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.0/Kino-TV-2.0.apk) | ~11 MB. Works on Google TV / Android TV with a D-pad remote. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.5.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.1/Kino-Windows-1.5.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+** | [Kino-TV-2.1.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.1/Kino-TV-2.1.apk) | ~11 MB. Works on Google TV / Android TV with a D-pad remote. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.0/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.0)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.1/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.1)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -27,6 +27,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 ### What you get
 
 - **Live TV** with provider groups, search, favourites, recent channels, and fast channel switching.
+- **TV guide** from the provider's XMLTV feed: the current programme and progress on every live channel, plus NOW / next on Windows and Android TV.
 - **Instant search** across channels, movies, and series — results appear while you type, no need to press a button.
 - **Movies and series** with recently added rows, episode lists, and a player shortcut back to the series.
 - **Continue watching per section** on Android TV: a Movies list and a Series list in the sidebar, with press-and-hold to remove an item.
@@ -41,7 +42,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 
 ### Install on Windows
 
-1. Download `Kino-Windows-1.4.zip` and extract the **whole** folder somewhere permanent.
+1. Download `Kino-Windows-1.5.zip` and extract the **whole** folder somewhere permanent.
 2. Run `kino.exe` from inside that folder. Keep `kino.exe` together with its `_internal` folder.
 3. Windows SmartScreen may warn because the build is not code-signed: choose **More info → Run anyway**.
 4. Enter your Xtream Codes server, username, and password — or paste an M3U playlist URL — then choose **Save & connect**.
@@ -50,7 +51,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV
 
-1. Copy `Kino-TV-2.0.apk` to the TV (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.1.apk` to the TV (USB drive, phone, or a downloader app).
 2. Open the APK on the TV and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. When Kino offers an update later, allow Kino itself under **Install unknown apps**, then tap **Download update** again.
@@ -58,7 +59,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.0.apk
+adb install -r Kino-TV-2.1.apk
 ```
 
 The TV app downloads updates itself — no browser is needed on the TV.
@@ -106,14 +107,14 @@ Both apps check the latest GitHub release:
 ### Verify the download (optional)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.4.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.0.apk -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.5.zip -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.1.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
-- `Kino-Windows-1.4.zip` — `0bd95675fe9111d362be5ad7a5d1ea63e4559c6e5c2207c8472ea550a1106116`
-- `Kino-TV-2.0.apk` — `de16de5ca364ba31d675f6e53cb6d81ce64e0f4938864255c22c7754ded2287e`
+- `Kino-Windows-1.5.zip` — `ce3e545185b2312594540cb723bcb7ecd8514896bccb35183d223877d2c61b84`
+- `Kino-TV-2.1.apk` — `c1bfa04058444b155734a6544db4358254a8ca884e67bd7e45917d72ef5a5bcf`
 
 ---
 
@@ -124,6 +125,7 @@ Known SHA-256 values:
 ### ما الذي تحصل عليه
 
 - **بث مباشر** مع مجموعات المزوّد، والبحث، والمفضلة، والقنوات الأخيرة، وتنقّل سريع بين القنوات.
+- **دليل البرامج** من ملف XMLTV الخاص بالمزوّد: البرنامج الحالي ونسبة تقدّمه على كل قناة مباشرة، مع NOW / التالي على ويندوز وأندرويد تي في.
 - **بحث فوري** أثناء الكتابة عبر القنوات والأفلام والمسلسلات — تظهر النتائج تلقائيًا دون الحاجة إلى زر بحث.
 - **أفلام ومسلسلات** مع صفوف «أُضيف حديثًا»، وقوائم الحلقات، وزر من المشغّل للعودة إلى صفحة المسلسل.
 - **متابعة المشاهدة لكل قسم** على أندرويد تي في: قائمة للأفلام وقائمة للمسلسلات في الشريط الجانبي، مع الضغط المطوّل على زر OK لإزالة أي عنصر.
@@ -138,7 +140,7 @@ Known SHA-256 values:
 
 ### التثبيت على ويندوز
 
-1. نزّل `Kino-Windows-1.4.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
+1. نزّل `Kino-Windows-1.5.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
 2. شغّل `kino.exe` من داخل المجلد. لا تنقل `kino.exe` بعيدًا عن مجلد `_internal`.
 3. قد يعرض Windows SmartScreen تحذيرًا لأن الملف غير موقّع رقميًا: اختر **More info** ثم **Run anyway**.
 4. أدخل بيانات Xtream Codes (السيرفر، اسم المستخدم، كلمة المرور) أو رابط قائمة M3U، ثم اختر **Save & connect**.
@@ -147,7 +149,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في
 
-1. انسخ `Kino-TV-2.0.apk` إلى التلفزيون (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.1.apk` إلى التلفزيون (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK على التلفزيون، واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. عند ظهور تحديث لاحقًا، اسمح لكينو نفسه ضمن **تثبيت تطبيقات غير معروفة**، ثم اضغط **Download update** مرة أخرى.
@@ -155,7 +157,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.0.apk
+adb install -r Kino-TV-2.1.apk
 ```
 
 تطبيق التلفزيون ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على التلفزيون.
@@ -203,17 +205,17 @@ adb install -r Kino-TV-2.0.apk
 ### التحقق من الملفات (اختياري)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.4.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.0.apk -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.5.zip -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.1.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
-- `Kino-Windows-1.4.zip` — `0bd95675fe9111d362be5ad7a5d1ea63e4559c6e5c2207c8472ea550a1106116`
-- `Kino-TV-2.0.apk` — `de16de5ca364ba31d675f6e53cb6d81ce64e0f4938864255c22c7754ded2287e`
+- `Kino-Windows-1.5.zip` — `ce3e545185b2312594540cb723bcb7ecd8514896bccb35183d223877d2c61b84`
+- `Kino-TV-2.1.apk` — `c1bfa04058444b155734a6544db4358254a8ca884e67bd7e45917d72ef5a5bcf`
 
 </div>
 
 ---
 
-Version 2.0 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.0) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.1 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.1) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

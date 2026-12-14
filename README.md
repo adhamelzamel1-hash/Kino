@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.5.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.4/Kino-Windows-1.5.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+ / phone** | [Kino-TV-2.4.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.4/Kino-TV-2.4.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.5.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.5/Kino-Windows-1.5.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+ / phone** | [Kino-TV-2.5.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.5/Kino-TV-2.5.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.4/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.4)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.5/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.5)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -27,9 +27,10 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 ### What you get
 
 - **Live TV** with provider groups, search, favourites, recent channels, and fast channel switching — with **Previous / Next channel** buttons in the player (and Up/Down on the TV remote, wrapping around the list).
-- **TV guide** from the provider's XMLTV feed: the current programme and progress on every live channel, plus NOW / next on Windows and Android TV.
+- **Smooth, continuous live playback:** live channels use a separate connection from library and guide downloads, and Kino reconnects automatically when a live stream drops — tap the message card to retry the channel you are watching.
+- **TV guide** from the provider's XMLTV feed: the current programme and progress on every live channel, plus NOW / next on Windows and Android TV. **Off by default on Android** — turn it on in **Settings → Program guide (EPG)** when you want programme listings.
 - **Instant search** across channels, movies, and series — results appear while you type, no need to press a button.
-- **Phone layout** on Android: choose **Settings → Screen layout → Phone layout** for a full touch interface in portrait or landscape, with a bottom tab bar, an immersive fullscreen player, swipe up/down for volume (right side) and brightness (left side), and double-tap the left/right half to skip −10 s / +10 s. TV layout stays the default.
+- **Phone layout** on Android: choose **Settings → Screen layout → Phone layout** for a full touch interface in portrait or landscape, with a bottom tab bar, an immersive fullscreen player, swipe up/down for volume (right side) and brightness (left side), and double-tap the left/right half to skip −10 s / +10 s. TV layout stays the default. The same touch gestures (volume/brightness swipe, double-tap skip, tap controls) and tappable buttons also work in **TV layout** on a touchscreen.
 - **Cast from your phone:** send live TV, movies, or series from the phone player to your TV / Chromecast. While casting, the phone becomes a remote — **Previous / Next channel** for live TV, play/pause, **−10 s / +10 s** and a seek bar for movies and series, **Volume − / +** (or swipe up/down on the right side), and **Stop casting** to continue on the phone.
 - **Movies and series** with recently added rows, episode lists, and a player shortcut back to the series.
 - **Continue watching per section** on Android TV: a Movies list and a Series list in the sidebar, with press-and-hold to remove an item.
@@ -53,7 +54,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.4.apk` to the device (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.5.apk` to the device (USB drive, phone, or a downloader app).
 2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
@@ -62,7 +63,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.4.apk
+adb install -r Kino-TV-2.5.apk
 ```
 
 The Android app downloads updates itself — no browser is needed on the device.
@@ -129,13 +130,13 @@ Both apps check the latest GitHub release:
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.5.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.4.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.5.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
 - `Kino-Windows-1.5.zip` — `ce3e545185b2312594540cb723bcb7ecd8514896bccb35183d223877d2c61b84`
-- `Kino-TV-2.4.apk` — `bbd997337036934b616e5537a9454cfe5dfdddfc9f016166fedc81a5c6ad9e28`
+- `Kino-TV-2.5.apk` — `0f88d70b084881f95f35fe9374c58e92de8023328fd4c2bed14a0dbe4f3bfd0c`
 
 ---
 
@@ -146,9 +147,10 @@ Known SHA-256 values:
 ### ما الذي تحصل عليه
 
 - **بث مباشر** مع مجموعات المزوّد، والبحث، والمفضلة، والقنوات الأخيرة، وتنقّل سريع بين القنوات — مع زرّي **السابق / التالي** في المشغّل (وأعلى/أسفل في ريموت التلفزيون، مع العودة من آخر قناة إلى أولها).
-- **دليل البرامج** من ملف XMLTV الخاص بالمزوّد: البرنامج الحالي ونسبة تقدّمه على كل قناة مباشرة، مع NOW / التالي على ويندوز وأندرويد تي في.
+- **بث مباشر مستمر وسلس:** القنوات المباشرة تستخدم اتصالًا منفصلًا عن تحميل المكتبة والدليل، ويعيد كينو الاتصال تلقائيًا عند انقطاع البث — واضغط على رسالة الخطأ لإعادة المحاولة على القناة التي تشاهدها.
+- **دليل البرامج** من ملف XMLTV الخاص بالمزوّد: البرنامج الحالي ونسبة تقدّمه على كل قناة مباشرة، مع NOW / التالي على ويندوز وأندرويد تي في. **مغلق افتراضيًا على أندرويد** — فعّله من **الإعدادات ← Program guide (EPG)** عندما تريد دليل البرامج.
 - **بحث فوري** أثناء الكتابة عبر القنوات والأفلام والمسلسلات — تظهر النتائج تلقائيًا دون الحاجة إلى زر بحث.
-- **واجهة الهاتف** على أندرويد: اختر **الإعدادات ← Screen layout ← Phone layout** للحصول على واجهة لمس كاملة في الوضع الطولي أو الأفقي، مع شريط تبويبات سفلي، ومشغّل ملء الشاشة، والسحب لأعلى/لأسفل على الجانب الأيمن للصوت وعلى الجانب الأيسر للسطوع، والضغط المزدوج على نصف الشاشة الأيسر/الأيمن للتقديم أو التأخير 10 ثوانٍ. يبقى تخطيط التلفزيون هو الافتراضي.
+- **واجهة الهاتف** على أندرويد: اختر **الإعدادات ← Screen layout ← Phone layout** للحصول على واجهة لمس كاملة في الوضع الطولي أو الأفقي، مع شريط تبويبات سفلي، ومشغّل ملء الشاشة، والسحب لأعلى/لأسفل على الجانب الأيمن للصوت وعلى الجانب الأيسر للسطوع، والضغط المزدوج على نصف الشاشة الأيسر/الأيمن للتقديم أو التأخير 10 ثوانٍ. يبقى تخطيط التلفزيون هو الافتراضي. وتعمل نفس حركات اللمس (سحب الصوت/السطوع، والضغط المزدوج للتقديم/التأخير، والضغط لإظهار الأدوات) والأزرار القابلة للمس أيضًا في **تخطيط التلفزيون** على الشاشات التي تدعم اللمس.
 - **البث من الهاتف:** أرسل البث المباشر أو الأفلام أو المسلسلات من مشغّل الهاتف إلى التلفزيون / Chromecast. أثناء البث يتحوّل الهاتف إلى ريموت — **القناة السابقة / التالية** للبث المباشر، والتشغيل/الإيقاف المؤقت و**±10 ثوانٍ** وشريط التقديم للأفلام والمسلسلات، و**خفض/رفع الصوت** (أو السحب لأعلى/لأسفل على الجانب الأيمن)، و**إيقاف البث** لمتابعة المشاهدة على الهاتف.
 - **أفلام ومسلسلات** مع صفوف «أُضيف حديثًا»، وقوائم الحلقات، وزر من المشغّل للعودة إلى صفحة المسلسل.
 - **متابعة المشاهدة لكل قسم** على أندرويد تي في: قائمة للأفلام وقائمة للمسلسلات في الشريط الجانبي، مع الضغط المطوّل على زر OK لإزالة أي عنصر.
@@ -172,7 +174,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.4.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.5.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
@@ -181,7 +183,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.4.apk
+adb install -r Kino-TV-2.5.apk
 ```
 
 تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
@@ -248,16 +250,16 @@ adb install -r Kino-TV-2.4.apk
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.5.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.4.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.5.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
 - `Kino-Windows-1.5.zip` — `ce3e545185b2312594540cb723bcb7ecd8514896bccb35183d223877d2c61b84`
-- `Kino-TV-2.4.apk` — `bbd997337036934b616e5537a9454cfe5dfdddfc9f016166fedc81a5c6ad9e28`
+- `Kino-TV-2.5.apk` — `0f88d70b084881f95f35fe9374c58e92de8023328fd4c2bed14a0dbe4f3bfd0c`
 
 </div>
 
 ---
 
-Version 2.4 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.4) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.5 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.5) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

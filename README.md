@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.6.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.7/Kino-Windows-1.6.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+ / phone** | [Kino-TV-2.7.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.7/Kino-TV-2.7.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.6.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/Kino-Windows-1.6.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+ / phone** | [Kino-TV-2.8.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/Kino-TV-2.8.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.7/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.7)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.8)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -43,8 +43,10 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 - **Every season listed:** fixed missing seasons on some series pages — all seasons offered by the provider now appear.
 - **Continue watching per section** on Android TV: a Movies list and a Series list in the sidebar, with press-and-hold to remove an item.
 - **Resume from the series page**: the detail screen offers "Resume Sx Ey" for your last-watched episode and pre-selects that season.
-- **Downloads** with a queue, priority controls, the real progress percentage, per-item pause/resume, automatic resume after an app restart, and ETA based on real download speed. Downloaded movies and episodes play offline on the phone and the TV.
-- **Subtitles** with optional automatic search, plus a filter for titles that have Arabic subtitles.
+- **Downloads** with a queue, priority controls, the real progress percentage, per-item pause/resume, automatic resume after an app restart, and ETA based on real download speed. A failed download now retries by itself until it finishes, and **Retry** works on a failed item. Active downloads show in your notifications with the movie title and **Downloading · N%**, and a notification tells you when one finishes. Downloaded movies and episodes play offline on the phone and the TV.
+- **Download folder and Gallery (Android):** finished downloads are saved to a normal video file in **Movies/Kino** by default and appear in the device Gallery — still playable offline inside Kino. Change the folder in **Settings → Download folder** (internal storage or SD card); when you change it, Kino offers to move your finished downloads to the new folder. Deleting a download in Kino deletes the file from the device.
+- **Subtitles** with optional automatic search, and a filter for titles that have Arabic subtitles. External subtitle files (`.srt` / `.vtt`) chosen with **Add subtitles** in the player now show on screen during playback, including offline movies.
+- **Compact player buttons:** the player controls are now smaller icon-only buttons (no text labels) — still large enough to tap on phone and tablet.
 - **Chromecast from Windows** for live HLS and on-demand playback, with queue and status controls.
 - **New-episode alerts** for series you follow.
 - **Arabic and English interface** on Android; colour themes on Windows.
@@ -62,7 +64,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.7.apk` to the device (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.8.apk` to the device (USB drive, phone, or a downloader app).
 2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
@@ -71,7 +73,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.7.apk
+adb install -r Kino-TV-2.8.apk
 ```
 
 The Android app downloads updates itself — no browser is needed on the device.
@@ -138,13 +140,13 @@ Both apps check the latest GitHub release:
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.6.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.7.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.8.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
 - `Kino-Windows-1.6.zip` — `b9c8c1a4b96b3349dee93ac9ecc387aeb5ed9df9684aaf39307c9ce6841d5398`
-- `Kino-TV-2.7.apk` — `e008a88815fa9c393eac4255dcc8e69d21bdd18d610e1fb44a8e7d79dce966f7`
+- `Kino-TV-2.8.apk` — `638336a4485919f45bdb1e53132edcedf201adfb5b684160065e6866aba3c858`
 
 ---
 
@@ -171,9 +173,11 @@ Known SHA-256 values:
 - **كل المواسم ظاهرة:** إصلاح المواسم المفقودة في بعض صفحات المسلسلات — تظهر الآن كل المواسم التي يوفّرها المزوّد.
 - **متابعة المشاهدة لكل قسم** على أندرويد تي في: قائمة للأفلام وقائمة للمسلسلات في الشريط الجانبي، مع الضغط المطوّل على زر OK لإزالة أي عنصر.
 - **الاستئناف من صفحة المسلسل**: تعرض صفحة التفاصيل زر «استئناف Sx Ey» لآخر حلقة شاهدتها وتختار الموسم تلقائيًا.
-- **تحميل** مع قائمة انتظار، وأولوية للتحميلات، ونسبة تقدّم حقيقية، وإيقاف/استكمال لكل عنصر، واستكمال تلقائي بعد إعادة تشغيل التطبيق، ووقت متبقٍّ محسوب من سرعة التحميل الفعلية. وتُشغَّل الأفلام والحلقات المحمّلة دون اتصال على الهاتف والتلفزيون.
-- **ترجمة** مع بحث تلقائي اختياري، وفلتر للعناوين التي تحتوي على ترجمة عربية.
+- **تحميل** مع قائمة انتظار، وأولوية للتحميلات، ونسبة تقدّم حقيقية، وإيقاف/استكمال لكل عنصر، واستكمال تلقائي بعد إعادة تشغيل التطبيق، ووقت متبقٍّ محسوب من سرعة التحميل الفعلية. التحميل الفاشل يعيد المحاولة تلقائيًا حتى يكتمل، وزر **إعادة المحاولة** يعمل الآن. تظهر التحميلات الجارية في الإشعارات مع اسم الفيلم و**جارٍ التنزيل · N%**، ويصلك إشعار عند اكتمال التحميل. وتُشغَّل الأفلام والحلقات المحمّلة دون اتصال على الهاتف والتلفزيون.
+- **مجلد التنزيلات ومعرض الصور (أندرويد):** تُحفظ التنزيلات المكتملة كملف فيديو عادي في **Movies/Kino** افتراضيًا وتظهر في معرض الصور — وتظل قابلة للتشغيل دون اتصال داخل كينو. غيّر المجلد من **الإعدادات ← مجلد التنزيلات** (التخزين الداخلي أو بطاقة SD)؛ وعند تغييره يعرض كينو نقل التنزيلات المكتملة إلى المجلد الجديد. حذف تنزيل من كينو يحذف الملف من الجهاز.
+- **ترجمة** مع بحث تلقائي اختياري، وفلتر للعناوين التي تحتوي على ترجمة عربية. وملفات الترجمة الخارجية (`.srt` / `.vtt`) المختارة من **Add subtitles** في المشغّل تظهر الآن على الشاشة أثناء التشغيل، بما فيها الأفلام المحمّلة.
 - **البث إلى Chromecast من تطبيق ويندوز** للبث المباشر والأفلام والمسلسلات، مع التحكم في قائمة التشغيل وحالة البث.
+- **أزرار مشغّل مدمجة:** أدوات التحكم في المشغّل أصبحت أيقونات أصغر بدون نصوص — وما زالت كبيرة بما يكفي للضغط على الهاتف والجهاز اللوحي.
 - **تنبيهات الحلقات الجديدة** للمسلسلات التي تتابعها.
 - **واجهة عربية وإنجليزية** على أندرويد، وثيمات ألوان على ويندوز.
 - **تحديثات مدمجة** من GitHub في التطبيقين.
@@ -190,7 +194,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.7.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.8.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
@@ -199,7 +203,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.7.apk
+adb install -r Kino-TV-2.8.apk
 ```
 
 تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
@@ -266,16 +270,16 @@ adb install -r Kino-TV-2.7.apk
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.6.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.7.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.8.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
 - `Kino-Windows-1.6.zip` — `b9c8c1a4b96b3349dee93ac9ecc387aeb5ed9df9684aaf39307c9ce6841d5398`
-- `Kino-TV-2.7.apk` — `e008a88815fa9c393eac4255dcc8e69d21bdd18d610e1fb44a8e7d79dce966f7`
+- `Kino-TV-2.8.apk` — `638336a4485919f45bdb1e53132edcedf201adfb5b684160065e6866aba3c858`
 
 </div>
 
 ---
 
-Version 2.7 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.7) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.8 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.8) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

@@ -15,7 +15,7 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.6.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/Kino-Windows-1.6.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v1.7-windows/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
 | **Android TV 9+ / phone** | [Kino-TV-2.8.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/Kino-TV-2.8.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
 [SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.8)
@@ -55,7 +55,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 
 ### Install on Windows
 
-1. Download `Kino-Windows-1.6.zip` and extract the **whole** folder somewhere permanent.
+1. Download `Kino-Windows-1.7.zip` and extract the **whole** folder somewhere permanent.
 2. Run `kino.exe` from inside that folder. Keep `kino.exe` together with its `_internal` folder.
 3. Windows SmartScreen may warn because the build is not code-signed: choose **More info → Run anyway**.
 4. Enter your Xtream Codes server, username, and password — or paste an M3U playlist URL — then choose **Save & connect**.
@@ -139,13 +139,13 @@ Both apps check the latest GitHub release:
 ### Verify the download (optional)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.6.zip -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
 Get-FileHash .\Kino-TV-2.8.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
-- `Kino-Windows-1.6.zip` — `b9c8c1a4b96b3349dee93ac9ecc387aeb5ed9df9684aaf39307c9ce6841d5398`
+- `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
 - `Kino-TV-2.8.apk` — `638336a4485919f45bdb1e53132edcedf201adfb5b684160065e6866aba3c858`
 
 ---
@@ -185,7 +185,7 @@ Known SHA-256 values:
 
 ### التثبيت على ويندوز
 
-1. نزّل `Kino-Windows-1.6.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
+1. نزّل `Kino-Windows-1.7.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
 2. شغّل `kino.exe` من داخل المجلد. لا تنقل `kino.exe` بعيدًا عن مجلد `_internal`.
 3. قد يعرض Windows SmartScreen تحذيرًا لأن الملف غير موقّع رقميًا: اختر **More info** ثم **Run anyway**.
 4. أدخل بيانات Xtream Codes (السيرفر، اسم المستخدم، كلمة المرور) أو رابط قائمة M3U، ثم اختر **Save & connect**.
@@ -269,13 +269,13 @@ adb install -r Kino-TV-2.8.apk
 ### التحقق من الملفات (اختياري)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.6.zip -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
 Get-FileHash .\Kino-TV-2.8.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
-- `Kino-Windows-1.6.zip` — `b9c8c1a4b96b3349dee93ac9ecc387aeb5ed9df9684aaf39307c9ce6841d5398`
+- `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
 - `Kino-TV-2.8.apk` — `638336a4485919f45bdb1e53132edcedf201adfb5b684160065e6866aba3c858`
 
 </div>

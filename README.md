@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v1.7-windows/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+ / phone** | [Kino-TV-2.8.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/Kino-TV-2.8.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.9/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+ / phone** | [Kino-TV-2.9.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.9/Kino-TV-2.9.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.8/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.8)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.9/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.9)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -64,7 +64,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.8.apk` to the device (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.9.apk` to the device (USB drive, phone, or a downloader app).
 2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
@@ -73,7 +73,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.8.apk
+adb install -r Kino-TV-2.9.apk
 ```
 
 The Android app downloads updates itself — no browser is needed on the device.
@@ -140,13 +140,13 @@ Both apps check the latest GitHub release:
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.8.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.9.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.8.apk` — `638336a4485919f45bdb1e53132edcedf201adfb5b684160065e6866aba3c858`
+- `Kino-TV-2.9.apk` — `f194a6e28f8caf8cceb67cbb9ef7b4a3d3d02a6f4d2585a78c3fd97c8d9caf2f`
 
 ---
 
@@ -194,7 +194,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.8.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.9.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
@@ -203,7 +203,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.8.apk
+adb install -r Kino-TV-2.9.apk
 ```
 
 تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
@@ -270,16 +270,16 @@ adb install -r Kino-TV-2.8.apk
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.8.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.9.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.8.apk` — `638336a4485919f45bdb1e53132edcedf201adfb5b684160065e6866aba3c858`
+- `Kino-TV-2.9.apk` — `f194a6e28f8caf8cceb67cbb9ef7b4a3d3d02a6f4d2585a78c3fd97c8d9caf2f`
 
 </div>
 
 ---
 
-Version 2.8 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.8) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.9 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.9) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

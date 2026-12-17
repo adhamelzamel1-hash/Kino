@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.10/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+ / phone** | [Kino-TV-2.10.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.10/Kino-TV-2.10.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.11/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+ / phone** | [Kino-TV-2.11.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.11/Kino-TV-2.11.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.10/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.10)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.11/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.11)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -34,7 +34,12 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 - **Drag the seeker:** in the TV layout player, tap once to show the controls, then swipe along the progress bar to jump anywhere in a movie or show. Full-screen playback hides the phone and tablet system buttons.
 - **Full names on focus:** provider groups and channel names that are cut off now show their full text in a card beside the selection as the remote focus moves onto them — no OK press needed.
 - **What's new after each update:** Kino shows a one-time card with the highlights of the version you just installed, then stays out of the way.
-- **Cast from your phone:** send live TV, movies, or series from the phone player to your TV / Chromecast. While casting, the phone becomes a remote — **Previous / Next channel** for live TV, play/pause, **−10 s / +10 s** and a seek bar for movies and series, **Volume − / +** (or swipe up/down on the right side), and **Stop casting** to continue on the phone.
+- **Themes:** pick a colour skin in **Settings → Themes** — **Kino Navy & Gold** (default), **OLED Black**, **Ramadan**, **Football Green**, or **Retro Cinema**. Each has a preview card, applies instantly without a restart, and is remembered.
+- **Ambient Mode:** the background glows with colours taken from the poster you focus, blended with the active theme. On by default; turn it off in **Settings → Ambient Mode**.
+- **TV focus design:** focused cards get a glowing ring, lift up and cast a shadow, rows keep a little margin so the glow is not clipped, missing or broken posters show the Kino logo with the title, and loading posters show a soft shimmer. In the phone layout a tap flashes the focus ring briefly.
+- **Quality badge:** a small pill in the player shows the real resolution and frame rate (for example `1080p · 50fps`) and a buffer-health dot (green, yellow, red). In **Auto** it appears with the controls and fades after about 4 seconds. **Settings → Quality Badge:** Auto (default), Always, Off.
+- **Auto Frame-Rate Matching (Android TV):** the TV matches its refresh rate to the video (50 fps → 50 Hz, 24 fps → 24 Hz) and switches back when playback stops. **Settings → Auto Frame-Rate Matching**, on by default; hidden on devices that cannot switch refresh rate. Phones show the badge only.
+- **Cast from your phone:** send live TV, movies, or series from the phone player to your TV / Chromecast — or to any DLNA screen such as a Samsung or Sony Smart TV. While casting, the phone becomes a remote — **Previous / Next channel** for live TV, play/pause, **−10 s / +10 s** and a seek bar for movies and series, **Volume − / +** (or swipe up/down on the right side), and **Stop casting** to continue on the phone.
 - **Movies and series** with recently added rows, episode lists, and a player shortcut back to the series.
 - **In-player episode controls:** inside a movie or episode the player now has **Next episode**, **Start from beginning** and **Episodes** buttons, and the next episode starts automatically when one ends (Windows and Android TV).
 - **Remote: Up/Down picks buttons:** on the TV remote, Up and Down inside a movie or episode now move onto the on-screen buttons instead of opening playback settings — Up to the top row (starting at Episodes), Down to the bottom row (starting at Play/Pause). Arrows move between buttons, OK selects, and Back returns to normal controls. Live TV channel switching is unchanged.
@@ -64,7 +69,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.10.apk` to the device (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.11.apk` to the device (USB drive, phone, or a downloader app).
 2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
@@ -73,7 +78,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.10.apk
+adb install -r Kino-TV-2.11.apk
 ```
 
 The Android app downloads updates itself — no browser is needed on the device.
@@ -140,13 +145,13 @@ Both apps check the latest GitHub release:
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.10.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.11.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.10.apk` — `ec321bd1d3c07d16844aca78d7106bf099e7367e5939dec39c38cd9afece3d9f`
+- `Kino-TV-2.11.apk` — `4f4b4231be12110152c3c8c32c3863b9654b9558e3618ed00cad4d0b863b4ae0`
 
 ---
 
@@ -164,7 +169,12 @@ Known SHA-256 values:
 - **اسحب شريط التقدم:** في مشغّل تخطيط التلفزيون اضغط مرة واحدة لإظهار أدوات التحكم ثم اسحب على شريط التقدم للانتقال إلى أي مكان في الفيلم أو المسلسل. والتشغيل بملء الشاشة يخفي أزرار النظام في الهاتف والجهاز اللوحي.
 - **الأسماء الكاملة عند التركيز:** مجموعات المزوّد وأسماء القنوات المقطوعة تعرض الآن النص الكامل في بطاقة بجانب العنصر عند انتقال مؤشر الريموت إليه — دون الضغط على OK.
 - **ما الجديد بعد كل تحديث:** يعرض كينو بطاقة مرة واحدة بعد كل تحديث بأهم ما تغيّر في الإصدار المثبّت، ثم لا تظهر مجددًا.
-- **البث من الهاتف:** أرسل البث المباشر أو الأفلام أو المسلسلات من مشغّل الهاتف إلى التلفزيون / Chromecast. أثناء البث يتحوّل الهاتف إلى ريموت — **القناة السابقة / التالية** للبث المباشر، والتشغيل/الإيقاف المؤقت و**±10 ثوانٍ** وشريط التقديم للأفلام والمسلسلات، و**خفض/رفع الصوت** (أو السحب لأعلى/لأسفل على الجانب الأيمن)، و**إيقاف البث** لمتابعة المشاهدة على الهاتف.
+- **الثيمات:** اختر شكل الألوان من **الإعدادات ← الثيمات** — **كينو الكحلي والذهبي** (الافتراضي)، **OLED أسود**، **رمضان**، **أخضر كرة القدم**، أو **سينما ريترو**. لكل ثيم بطاقة معاينة، ويُطبَّق فورًا دون إعادة تشغيل، ويُحفظ اختيارك.
+- **الوضع المحيط:** تتوهّج الخلفية بألوان البوستر المحدد وممتزجة مع الثيم الحالي. مفعّل افتراضيًا؛ أوقفه من **الإعدادات ← الوضع المحيط**.
+- **تصميم التركيز للتلفزيون:** البطاقات المحددة تحصل على إطار متوهّج وترتفع قليلًا وتُلقي ظلًا، وللصفوف هامش صغير حتى لا يُقتطع التوهّج، والبوسترات الناقصة أو المعطوبة تعرض شعار كينو مع العنوان، والبوسترات قيد التحميل تعرض وميضًا ناعمًا. وفي واجهة الهاتف تُضيء حلقة التركيز لحظة عند اللمس.
+- **شارة الجودة:** شارة صغيرة في المشغّل تعرض الدقة ومعدل الإطارات الحقيقيين (مثل `1080p · 50fps`) ونقطة لصحة التخزين المؤقت (أخضر، أصفر، أحمر). في وضع **تلقائي** تظهر مع أدوات التحكم وتختفي بعد نحو 4 ثوانٍ. **الإعدادات ← شارة الجودة:** تلقائي (الافتراضي)، دائمًا، إيقاف.
+- **مطابقة معدل الإطارات تلقائيًا (أندرويد تي في):** يطابق التلفزيون معدل تحديث الشاشة مع الفيديو (50 إطارًا/ث → 50 هرتز، 24 إطارًا/ث → 24 هرتز) ويعيده عند إيقاف التشغيل. **الإعدادات ← مطابقة معدل الإطارات تلقائيًا**، مفعّلة افتراضيًا، وتُخفى على الأجهزة التي لا تدعم تغيير معدل التحديث. الهواتف تعرض الشارة فقط.
+- **البث من الهاتف:** أرسل البث المباشر أو الأفلام أو المسلسلات من مشغّل الهاتف إلى التلفزيون / Chromecast — أو إلى أي شاشة DLNA مثل تلفزيونات Samsung وSony الذكية. أثناء البث يتحوّل الهاتف إلى ريموت — **القناة السابقة / التالية** للبث المباشر، والتشغيل/الإيقاف المؤقت و**±10 ثوانٍ** وشريط التقديم للأفلام والمسلسلات، و**خفض/رفع الصوت** (أو السحب لأعلى/لأسفل على الجانب الأيمن)، و**إيقاف البث** لمتابعة المشاهدة على الهاتف.
 - **أفلام ومسلسلات** مع صفوف «أُضيف حديثًا»، وقوائم الحلقات، وزر من المشغّل للعودة إلى صفحة المسلسل.
 - **أزرار الحلقات داخل المشغّل:** أصبح داخل الفيلم أو الحلقة أزرار **الحلقة التالية** و**البدء من البداية** و**الحلقات**، وتبدأ الحلقة التالية تلقائيًا عند انتهاء الحالية (ويندوز وأندرويد تي في).
 - **الريموت: أعلى/أسفل للأزرار:** في ريموت التلفزيون، ينقل زرّا أعلى وأسفل داخل الفيلم أو الحلقة الآن إلى الأزرار الظاهرة على الشاشة بدلًا من فتح إعدادات التشغيل — «أعلى» إلى الصف العلوي (بدءًا من الحلقات) و«أسفل» إلى الصف السفلي (بدءًا من التشغيل/الإيقاف). والأسهم تتنقل بين الأزرار، وOK للاختيار، ورجوع للعودة إلى التحكم العادي. وتغيير قنوات البث المباشر كما هو.
@@ -194,7 +204,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.10.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.11.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
@@ -203,7 +213,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.10.apk
+adb install -r Kino-TV-2.11.apk
 ```
 
 تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
@@ -270,16 +280,16 @@ adb install -r Kino-TV-2.10.apk
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.10.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.11.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.10.apk` — `ec321bd1d3c07d16844aca78d7106bf099e7367e5939dec39c38cd9afece3d9f`
+- `Kino-TV-2.11.apk` — `4f4b4231be12110152c3c8c32c3863b9654b9558e3618ed00cad4d0b863b4ae0`
 
 </div>
 
 ---
 
-Version 2.10 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.10) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.11 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.11) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

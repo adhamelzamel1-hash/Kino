@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.11/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+ / phone** | [Kino-TV-2.11.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.11/Kino-TV-2.11.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.12/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+ / phone** | [Kino-TV-2.12.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.12/Kino-TV-2.12.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.11/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.11)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.12/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.12)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -42,6 +42,8 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 - **Cast from your phone:** send live TV, movies, or series from the phone player to your TV / Chromecast — or to any DLNA screen such as a Samsung or Sony Smart TV. While casting, the phone becomes a remote — **Previous / Next channel** for live TV, play/pause, **−10 s / +10 s** and a seek bar for movies and series, **Volume − / +** (or swipe up/down on the right side), and **Stop casting** to continue on the phone.
 - **Movies and series** with recently added rows, episode lists, and a player shortcut back to the series.
 - **In-player episode controls:** inside a movie or episode the player now has **Next episode**, **Start from beginning** and **Episodes** buttons, and the next episode starts automatically when one ends (Windows and Android TV).
+- **Next Episode Countdown & Autoplay:** in the last seconds of an episode a card slides in with the next episode and a live countdown; the following episode starts by itself when the countdown reaches zero. **Play Now** starts it immediately, while **Watch Credits** (or Back) stays on the current episode. The timer follows the video — pausing freezes it, seeking out hides the card, seeking back brings it back — and when a stream does not report its length, auto-advance waits for the real end so nothing is cut early. **Are You Still Watching?** pauses and asks after 3 or 5 episodes in a row. In **Settings → Playback:** Next Episode Autoplay, Countdown Duration (5 / 10 / 15 / 30 s), Skip Ending Credits and Are You Still Watching.
+- **Falling snow:** a light snowfall drifts over the TV and phone screens. On by default; turn it off in **Settings → Snowfall**.
 - **Remote: Up/Down picks buttons:** on the TV remote, Up and Down inside a movie or episode now move onto the on-screen buttons instead of opening playback settings — Up to the top row (starting at Episodes), Down to the bottom row (starting at Play/Pause). Arrows move between buttons, OK selects, and Back returns to normal controls. Live TV channel switching is unchanged.
 - **Search history:** your recent searches appear on the Search screen — pick one to search again, remove it, or clear the whole list.
 - **Update badge:** a small **Update available** badge appears beside the **Menu map** icon when a newer Kino version is ready.
@@ -69,7 +71,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.11.apk` to the device (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.12.apk` to the device (USB drive, phone, or a downloader app).
 2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
@@ -78,7 +80,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.11.apk
+adb install -r Kino-TV-2.12.apk
 ```
 
 The Android app downloads updates itself — no browser is needed on the device.
@@ -145,13 +147,13 @@ Both apps check the latest GitHub release:
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.11.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.12.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.11.apk` — `4f4b4231be12110152c3c8c32c3863b9654b9558e3618ed00cad4d0b863b4ae0`
+- `Kino-TV-2.12.apk` — `a45b459345973b75cf2c3f80b95668caacc2609812e501be825c594d16c157d5`
 
 ---
 
@@ -177,6 +179,8 @@ Known SHA-256 values:
 - **البث من الهاتف:** أرسل البث المباشر أو الأفلام أو المسلسلات من مشغّل الهاتف إلى التلفزيون / Chromecast — أو إلى أي شاشة DLNA مثل تلفزيونات Samsung وSony الذكية. أثناء البث يتحوّل الهاتف إلى ريموت — **القناة السابقة / التالية** للبث المباشر، والتشغيل/الإيقاف المؤقت و**±10 ثوانٍ** وشريط التقديم للأفلام والمسلسلات، و**خفض/رفع الصوت** (أو السحب لأعلى/لأسفل على الجانب الأيمن)، و**إيقاف البث** لمتابعة المشاهدة على الهاتف.
 - **أفلام ومسلسلات** مع صفوف «أُضيف حديثًا»، وقوائم الحلقات، وزر من المشغّل للعودة إلى صفحة المسلسل.
 - **أزرار الحلقات داخل المشغّل:** أصبح داخل الفيلم أو الحلقة أزرار **الحلقة التالية** و**البدء من البداية** و**الحلقات**، وتبدأ الحلقة التالية تلقائيًا عند انتهاء الحالية (ويندوز وأندرويد تي في).
+- **العدّ التنازلي للحلقة التالية والتشغيل التلقائي:** في آخر ثواني الحلقة تظهر بطاقة «التالي» بالحلقة التالية مع عدّ تنازلي مباشر، وتبدأ الحلقة التالية تلقائيًا عند وصول العدّ إلى الصفر. **تشغيل الآن** يبدأها فورًا، و**مشاهدة النهاية** (أو رجوع) يُبقيك على الحلقة الحالية. العدّ يتبع الفيديو — الإيقاف المؤقت يجمّده، والانتقال خارج نافذة العدّ يخفي البطاقة والعودة إليها تُعيدها — وإذا لم يُبلّغ البث عن مدّته ينتظر التشغيل التلقائي النهاية الحقيقية حتى لا تُقطع الحلقة. **هل ما زلت تشاهد؟** يوقف التشغيل مؤقتًا ويسألك بعد 3 أو 5 حلقات متتالية. ومن **الإعدادات ← التشغيل:** التشغيل التلقائي للحلقة التالية، ومدة العد التنازلي (5 / 10 / 15 / 30 ث)، وتخطي اعتمادات النهاية، وهل ما زلت تشاهد.
+- **تساقط الثلوج:** ثلوج خفيفة تتساقط فوق شاشات التلفزيون والهاتف. مفعّلة افتراضيًا؛ أوقفها من **الإعدادات ← تساقط الثلوج**.
 - **الريموت: أعلى/أسفل للأزرار:** في ريموت التلفزيون، ينقل زرّا أعلى وأسفل داخل الفيلم أو الحلقة الآن إلى الأزرار الظاهرة على الشاشة بدلًا من فتح إعدادات التشغيل — «أعلى» إلى الصف العلوي (بدءًا من الحلقات) و«أسفل» إلى الصف السفلي (بدءًا من التشغيل/الإيقاف). والأسهم تتنقل بين الأزرار، وOK للاختيار، ورجوع للعودة إلى التحكم العادي. وتغيير قنوات البث المباشر كما هو.
 - **سجل البحث:** تظهر عمليات البحث الأخيرة في شاشة البحث — اختر واحدة للبحث مجددًا، أو احذفها، أو امسح القائمة كلها.
 - **شارة التحديث:** تظهر شارة صغيرة **يتوفر تحديث** بجانب أيقونة **خريطة القائمة** عند توفر إصدار أحدث من كينو.
@@ -204,7 +208,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.11.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.12.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
@@ -213,7 +217,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.11.apk
+adb install -r Kino-TV-2.12.apk
 ```
 
 تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
@@ -280,16 +284,16 @@ adb install -r Kino-TV-2.11.apk
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.11.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.12.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.11.apk` — `4f4b4231be12110152c3c8c32c3863b9654b9558e3618ed00cad4d0b863b4ae0`
+- `Kino-TV-2.12.apk` — `a45b459345973b75cf2c3f80b95668caacc2609812e501be825c594d16c157d5`
 
 </div>
 
 ---
 
-Version 2.11 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.11) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.12 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.12) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

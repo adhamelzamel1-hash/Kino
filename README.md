@@ -1,8 +1,8 @@
 # Kino Stream · كينو ستريم
 
-**A free IPTV player for Windows, Android TV and phones — live channels, movies, series, downloads, subtitles, and Chromecast from the PC or the phone.**
+**A free IPTV player for Windows, Android TV and phones — live channels, movies, series, smart search, your own group order, downloads, subtitles, and Chromecast from the PC or the phone.**
 
-**مشغّل IPTV مجاني لويندوز وأندرويد تي في والهواتف — بث مباشر، أفلام، مسلسلات، تحميل، ترجمة، وبث إلى Chromecast من الكمبيوتر أو الهاتف.**
+**مشغّل IPTV مجاني لويندوز وأندرويد تي في والهواتف — بث مباشر، أفلام، مسلسلات، بحث ذكي، ترتيب مجموعاتك، تحميل، ترجمة، وبث إلى Chromecast من الكمبيوتر أو الهاتف.**
 
 [English](#english) · [العربية](#arabic) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
 
@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.12/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
-| **Android TV 9+ / phone** | [Kino-TV-2.12.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.12/Kino-TV-2.12.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.7.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.13/Kino-Windows-1.7.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. |
+| **Android TV 9+ / phone** | [Kino-TV-2.13.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.13/Kino-TV-2.13.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.12/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.12)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.13/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.13)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -30,6 +30,10 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 - **Smooth, continuous live playback:** live channels use a separate connection from library and guide downloads, and Kino reconnects automatically when a live stream drops — tap the message card to retry the channel you are watching.
 - **TV guide** from the provider's XMLTV feed: the current programme and progress on every live channel, plus NOW / next on Windows and Android TV. **Off by default on Android** — turn it on in **Settings → Program guide (EPG)** when you want programme listings.
 - **Instant search** across channels, movies, and series — results appear while you type, no need to press a button.
+- **Smart search:** results still appear while you type, and small spelling mistakes no longer hide a title — “harry poter” finds Harry Potter and “game of trones” finds Game of Thrones. Arabic and English are both understood: letters are normalised (ة/ه، ى/ي, accents, tatweel, Arabic-Indic digits), so “قصه حب” finds قصة حب.
+- **Manage groups & sorting:** open **Settings → Groups & sorting → Manage groups** for Live TV, Movies or Series to make the provider's own groups yours — **reorder** them (drag the handle on a touchscreen, or focus a row and use **Move up / Move down** with the remote), **pin** groups to the top, **hide** the ones you never watch, and **rename** them locally. **Search groups** in long lists, switch on **Hide empty groups**, and use **Frequently used** — Kino remembers the groups you open and **Pin frequently used** pins the top ones with one tap. **Reset to provider order** restores the original list. Your changes are saved on this device for each provider and section, survive playlist refreshes (new provider groups join at the end of your order), and never modify the provider's playlist; groups are tracked by the provider's stable category ID (M3U: `group-title`).
+- **Sort inside groups:** choose **Provider order**, **A–Z**, **Top rated**, **Newest** or **Oldest** for the movies and series inside each group. Sorting that needs ratings or dates only appears when the provider actually supplies them — Kino never invents ratings, genres, years or dates.
+- **Always-fresh library:** Kino now refreshes its search index by itself every day, so newly added movies and series show up in search without a manual refresh. A refresh replaces one provider category at a time, so the old catalogue stays searchable and the TV stays smooth while it runs, and an interrupted refresh resumes where it left off.
 - **Phone layout** on Android: choose **Settings → Screen layout → Phone layout** for a full touch interface in portrait or landscape, with a bottom tab bar, an immersive fullscreen player, swipe up/down for volume (right side) and brightness (left side), and double-tap the left/right half to skip −10 s / +10 s. TV layout stays the default. The same touch gestures (volume/brightness swipe, double-tap skip, tap controls) and tappable buttons also work in **TV layout** on a touchscreen.
 - **Drag the seeker:** in the TV layout player, tap once to show the controls, then swipe along the progress bar to jump anywhere in a movie or show. Full-screen playback hides the phone and tablet system buttons.
 - **Full names on focus:** provider groups and channel names that are cut off now show their full text in a card beside the selection as the remote focus moves onto them — no OK press needed.
@@ -71,7 +75,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.12.apk` to the device (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.13.apk` to the device (USB drive, phone, or a downloader app).
 2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
@@ -80,7 +84,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.12.apk
+adb install -r Kino-TV-2.13.apk
 ```
 
 The Android app downloads updates itself — no browser is needed on the device.
@@ -143,17 +147,25 @@ Both apps check the latest GitHub release:
 
 *Phone layout: casting to the TV — the phone controls channels, volume and playback.*
 
+**Groups & sorting**
+
+| Manage groups (TV layout) | Manage groups (phone layout) |
+|:---:|:---:|
+| [![Manage groups on the TV layout](screenshots/tv-groups.png)](screenshots/tv-groups.png) | [![Manage groups in the phone layout](screenshots/phone-groups.png)](screenshots/phone-groups.png) |
+
+*Reorder, pin, hide or rename the provider's groups; hide empty groups; pin your frequently used groups; sort the items inside each group.*
+
 ### Verify the download (optional)
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.12.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.13.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.12.apk` — `a45b459345973b75cf2c3f80b95668caacc2609812e501be825c594d16c157d5`
+- `Kino-TV-2.13.apk` — `fcea6299521de273a0b1660aa39bb07a141f16bc5ff142f974769f2ad7c7797e`
 
 ---
 
@@ -167,6 +179,10 @@ Known SHA-256 values:
 - **بث مباشر مستمر وسلس:** القنوات المباشرة تستخدم اتصالًا منفصلًا عن تحميل المكتبة والدليل، ويعيد كينو الاتصال تلقائيًا عند انقطاع البث — واضغط على رسالة الخطأ لإعادة المحاولة على القناة التي تشاهدها.
 - **دليل البرامج** من ملف XMLTV الخاص بالمزوّد: البرنامج الحالي ونسبة تقدّمه على كل قناة مباشرة، مع NOW / التالي على ويندوز وأندرويد تي في. **مغلق افتراضيًا على أندرويد** — فعّله من **الإعدادات ← Program guide (EPG)** عندما تريد دليل البرامج.
 - **بحث فوري** أثناء الكتابة عبر القنوات والأفلام والمسلسلات — تظهر النتائج تلقائيًا دون الحاجة إلى زر بحث.
+- **البحث الذكي:** تظهر النتائج أثناء الكتابة، ولم تعد الأخطاء الإملائية الصغيرة تخفي عنوانًا — «harry poter» يجد Harry Potter و«game of trones» يجد Game of Thrones. ويفهم العربية والإنجليزية: تُطبَّع الحروف (ة/ه، ى/ي، والتشكيل والتطويل والأرقام العربية)، لذا «قصه حب» تجد قصة حب.
+- **إدارة المجموعات والترتيب:** افتح **الإعدادات ← المجموعات والترتيب ← إدارة المجموعات** للبث المباشر أو الأفلام أو المسلسلات لتجعل مجموعات المزوّد كما تريد — **أعد ترتيبها** (اسحب المقبض على شاشة اللمس، أو ركّز على الصف واستخدم **تحريك لأعلى / تحريك لأسفل** من الريموت)، و**ثبّت** المجموعات في الأعلى، و**أخفِ** ما لا تشاهده، و**أعد تسميتها** محليًا. **ابحث في المجموعات** في القوائم الطويلة، وفعّل **إخفاء المجموعات الفارغة**، واستخدم **الأكثر استخدامًا** — يتذكّر كينو المجموعات التي تفتحها وزر **تثبيت الأكثر استخدامًا** يثبّت أعلاها بلمسة واحدة. وزر **إعادة ترتيب المزوّد الأصلي** يعيد القائمة الأصلية. تُحفظ تغييراتك على هذا الجهاز لكل مزوّد وقسم، وتبقى بعد تحديث قائمة التشغيل (تنضم مجموعات المزوّد الجديدة إلى نهاية ترتيبك)، ولا تعدّل قائمة تشغيل المزوّد أبدًا؛ وتُتتبَّع المجموعات بمعرّف التصنيف الثابت لدى المزوّد (وفي M3U: `group-title`).
+- **الترتيب داخل المجموعات:** اختر **ترتيب المزوّد** أو **أبجديًا** أو **الأعلى تقييمًا** أو **الأحدث** أو **الأقدم** للأفلام والمسلسلات داخل كل مجموعة. والترتيب الذي يحتاج تقييمات أو تواريخ يظهر فقط عندما يوفّرها المزوّد فعلًا — ولا يخترع كينو تقييمات أو أنواعًا أو سنوات أو تواريخ.
+- **مكتبة محدَّثة دائمًا:** يحدّث كينو فهرس البحث تلقائيًا كل يوم، فتظهر الأفلام والمسلسلات المضافة حديثًا في البحث دون تحديث يدوي. ويستبدل التحديث تصنيفًا واحدًا من المزوّد في كل مرة، فتبقى المكتبة القديمة قابلة للبحث ويبقى التلفزيون سريعًا أثناء عمله، ويكمل التحديث المنقطع من حيث توقّف.
 - **واجهة الهاتف** على أندرويد: اختر **الإعدادات ← Screen layout ← Phone layout** للحصول على واجهة لمس كاملة في الوضع الطولي أو الأفقي، مع شريط تبويبات سفلي، ومشغّل ملء الشاشة، والسحب لأعلى/لأسفل على الجانب الأيمن للصوت وعلى الجانب الأيسر للسطوع، والضغط المزدوج على نصف الشاشة الأيسر/الأيمن للتقديم أو التأخير 10 ثوانٍ. يبقى تخطيط التلفزيون هو الافتراضي. وتعمل نفس حركات اللمس (سحب الصوت/السطوع، والضغط المزدوج للتقديم/التأخير، والضغط لإظهار الأدوات) والأزرار القابلة للمس أيضًا في **تخطيط التلفزيون** على الشاشات التي تدعم اللمس.
 - **اسحب شريط التقدم:** في مشغّل تخطيط التلفزيون اضغط مرة واحدة لإظهار أدوات التحكم ثم اسحب على شريط التقدم للانتقال إلى أي مكان في الفيلم أو المسلسل. والتشغيل بملء الشاشة يخفي أزرار النظام في الهاتف والجهاز اللوحي.
 - **الأسماء الكاملة عند التركيز:** مجموعات المزوّد وأسماء القنوات المقطوعة تعرض الآن النص الكامل في بطاقة بجانب العنصر عند انتقال مؤشر الريموت إليه — دون الضغط على OK.
@@ -208,7 +224,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.12.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.13.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
@@ -217,7 +233,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.12.apk
+adb install -r Kino-TV-2.13.apk
 ```
 
 تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
@@ -280,20 +296,28 @@ adb install -r Kino-TV-2.12.apk
 
 *واجهة الهاتف: البث إلى التلفزيون — الهاتف يتحكّم في القنوات والصوت والتشغيل.*
 
+**المجموعات والترتيب**
+
+| إدارة المجموعات (تخطيط التلفزيون) | إدارة المجموعات (واجهة الهاتف) |
+|:---:|:---:|
+| [![إدارة المجموعات في تخطيط التلفزيون](screenshots/tv-groups.png)](screenshots/tv-groups.png) | [![إدارة المجموعات في واجهة الهاتف](screenshots/phone-groups.png)](screenshots/phone-groups.png) |
+
+*أعد ترتيب مجموعات المزوّد أو ثبّتها أو أخفِها أو أعد تسميتها؛ أخفِ المجموعات الفارغة؛ ثبّت الأكثر استخدامًا؛ ورتّب العناصر داخل كل مجموعة.*
+
 ### التحقق من الملفات (اختياري)
 
 ```powershell
 Get-FileHash .\Kino-Windows-1.7.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.12.apk -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.13.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
 - `Kino-Windows-1.7.zip` — `4ccd754269524eef126780316180c7662a25a2d7a543c687a350a1185e4554a6`
-- `Kino-TV-2.12.apk` — `a45b459345973b75cf2c3f80b95668caacc2609812e501be825c594d16c157d5`
+- `Kino-TV-2.13.apk` — `fcea6299521de273a0b1660aa39bb07a141f16bc5ff142f974769f2ad7c7797e`
 
 </div>
 
 ---
 
-Version 2.12 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.12) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.13 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.13) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

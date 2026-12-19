@@ -15,10 +15,10 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.9.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.15/Kino-Windows-1.9.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. Adds **Kino Sync**; 1.9 fixes synced episodes missing from PC **Continue watching**. |
-| **Android TV 9+ / phone** | [Kino-TV-2.15.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.15/Kino-TV-2.15.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. 2.15 fixes synced **Continue watching** and adds **ratings on poster cards**. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.10.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.16/Kino-Windows-1.10.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. Adds **Kino Sync**, the **Update playlist** schedule, and fixes synced episodes missing from PC **Continue watching** when the library is stale. |
+| **Android TV 9+ / phone** | [Kino-TV-2.16.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.16/Kino-TV-2.16.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. 2.16 fixes synced **Continue watching** for series missing from a stale library and adds the **Update playlist** schedule. |
 
-[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.15/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.15)
+[SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.16/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.16)
 
 Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are hosted on GitHub.
 
@@ -26,7 +26,9 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 
 ### What you get
 
-- **Kino Sync (local, no cloud):** keep your **favourites, watch progress, recent live channels, group customisation and a few settings** in step between your Windows PC and your Android phone, tablet and TV — directly over your own Wi‑Fi, with no account and no cloud server. Turn it on in **Settings → Kino Sync** on each device; one device shows a 6-digit code (valid 2 minutes) and the other joins with that code. Pair each pair of devices once (PC↔phone, PC↔TV, PC↔tablet, phone↔TV…). Everything is encrypted end-to-end with keys created at pairing, deletions propagate too, and sync stays scoped to the same provider (server + username) so different providers never mix. A backup is written before sync is first turned on, nothing changes if you never enable it, and **Sync Diagnostics** shows devices, pending changes, last sync, records sent/received and recent errors — never your credentials. Both devices need Kino open on the same Wi‑Fi to sync. *Windows 1.8 adds Kino Sync (1.9 is the latest Windows build); on Android it is in 2.14 and newer (2.15 is the latest Android build).*
+- **Kino Sync (local, no cloud):** keep your **favourites, watch progress, recent live channels, group customisation and a few settings** in step between your Windows PC and your Android phone, tablet and TV — directly over your own Wi‑Fi, with no account and no cloud server. Turn it on in **Settings → Kino Sync** on each device; one device shows a 6-digit code (valid 2 minutes) and the other joins with that code. Pair each pair of devices once (PC↔phone, PC↔TV, PC↔tablet, phone↔TV…). Everything is encrypted end-to-end with keys created at pairing, deletions propagate too, and sync stays scoped to the same provider (server + username) so different providers never mix. A backup is written before sync is first turned on, nothing changes if you never enable it, and **Sync Diagnostics** shows devices, pending changes, last sync, records sent/received and recent errors — never your credentials. Both devices need Kino open on the same Wi‑Fi to sync. *Windows 1.8 adds Kino Sync (1.10 is the latest Windows build); on Android it is in 2.14 and newer (2.16 is the latest Android build).*
+- **Fixed in 2.16 / Windows 1.10 — Continue watching when the library is stale:** episodes you watched on another device now appear in **Continue watching** even if that series is missing from this device's local movie/series list (for example an old TV or PC library that has not been refreshed since the series was added). Kino fetches the series details directly by its ID, adds the episode, applies the progress and shows the fetched poster; removed series are not retried in a loop.
+- **Update playlist schedule:** in **Settings → Update playlist** choose **Off**, **On app start**, or **Every 6, 12 or 24 hours** (default 24 hours). Kino refreshes the movie and series list in the background on that schedule and never during playback; live channels on Android always load fresh each time the app opens. **Refresh library** still works any time.
 - **Fixed in Windows 1.9 — Continue watching on the PC:** episodes you watched on your phone, tablet or TV now appear in **Continue watching** on Windows even if you never opened that series on the PC before. 1.8 left progress for episodes of series it had not opened under "Waiting for matching content"; 1.9 fetches the series' episode list automatically and adds the progress to Continue watching.
 - **Fixed in Android 2.15 — Continue watching on Android:** episodes you watched on your phone, tablet, TV or PC now appear in **Continue watching** on Android even if you never opened that series on that device before — Kino fetches the series' episode list in the background and applies the progress. Continue watching cards also show the series poster or movie cover for synced items.
 - **Ratings on movie and series cards:** the provider's rating now appears on the top corner of each movie and series poster card (for example ★ 7.5), rounded to one decimal.
@@ -37,7 +39,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 - **Smart search:** results still appear while you type, and small spelling mistakes no longer hide a title — “harry poter” finds Harry Potter and “game of trones” finds Game of Thrones. Arabic and English are both understood: letters are normalised (ة/ه، ى/ي, accents, tatweel, Arabic-Indic digits), so “قصه حب” finds قصة حب.
 - **Manage groups & sorting:** open **Settings → Groups & sorting → Manage groups** for Live TV, Movies or Series to make the provider's own groups yours — **reorder** them (drag the handle on a touchscreen, or focus a row and use **Move up / Move down** with the remote), **pin** groups to the top, **hide** the ones you never watch, and **rename** them locally. **Search groups** in long lists, switch on **Hide empty groups**, and use **Frequently used** — Kino remembers the groups you open and **Pin frequently used** pins the top ones with one tap. **Reset to provider order** restores the original list. Your changes are saved on this device for each provider and section, survive playlist refreshes (new provider groups join at the end of your order), and never modify the provider's playlist; groups are tracked by the provider's stable category ID (M3U: `group-title`).
 - **Sort inside groups:** choose **Provider order**, **A–Z**, **Top rated**, **Newest** or **Oldest** for the movies and series inside each group. Sorting that needs ratings or dates only appears when the provider actually supplies them — Kino never invents ratings, genres, years or dates.
-- **Always-fresh library:** Kino now refreshes its search index by itself every day, so newly added movies and series show up in search without a manual refresh. A refresh replaces one provider category at a time, so the old catalogue stays searchable and the TV stays smooth while it runs, and an interrupted refresh resumes where it left off.
+- **Always-fresh library:** Kino refreshes its search index by itself on the schedule you pick in **Settings → Update playlist** (every 24 hours by default, or on app start, every 6 or 12 hours; Off keeps your saved list until you press **Refresh library**), so newly added movies and series show up in search without a manual refresh. A refresh replaces one provider category at a time, so the old catalogue stays searchable and the TV stays smooth while it runs, and an interrupted refresh resumes where it left off.
 - **Phone layout** on Android: choose **Settings → Screen layout → Phone layout** for a full touch interface in portrait or landscape, with a bottom tab bar, an immersive fullscreen player, swipe up/down for volume (right side) and brightness (left side), and double-tap the left/right half to skip −10 s / +10 s. TV layout stays the default. The same touch gestures (volume/brightness swipe, double-tap skip, tap controls) and tappable buttons also work in **TV layout** on a touchscreen.
 - **Drag the seeker:** in the TV layout player, tap once to show the controls, then swipe along the progress bar to jump anywhere in a movie or show. Full-screen playback hides the phone and tablet system buttons.
 - **Full names on focus:** provider groups and channel names that are cut off now show their full text in a card beside the selection as the remote focus moves onto them — no OK press needed.
@@ -70,7 +72,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 
 ### Install on Windows
 
-1. Download `Kino-Windows-1.9.zip` and extract the **whole** folder somewhere permanent.
+1. Download `Kino-Windows-1.10.zip` and extract the **whole** folder somewhere permanent.
 2. Run `kino.exe` from inside that folder. Keep `kino.exe` together with its `_internal` folder.
 3. Windows SmartScreen may warn because the build is not code-signed: choose **More info → Run anyway**.
 4. Enter your Xtream Codes server, username, and password — or paste an M3U playlist URL — then choose **Save & connect**.
@@ -79,7 +81,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 
 ### Install on Android TV / Google TV / phone
 
-1. Copy `Kino-TV-2.15.apk` to the device (USB drive, phone, or a downloader app).
+1. Copy `Kino-TV-2.16.apk` to the device (USB drive, phone, or a downloader app).
 2. Open the APK and allow **Install unknown apps** for the file manager or browser you use.
 3. Install and open Kino.
 4. On a phone, open **Settings → Screen layout** and choose **Phone layout** (the app starts in TV layout until you switch; the choice is remembered).
@@ -88,7 +90,7 @@ No installer or administrator rights are needed. Windows credentials are encrypt
 Or install over ADB:
 
 ```bash
-adb install -r Kino-TV-2.15.apk
+adb install -r Kino-TV-2.16.apk
 ```
 
 The Android app downloads updates itself — no browser is needed on the device.
@@ -162,14 +164,14 @@ Both apps check the latest GitHub release:
 ### Verify the download (optional)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.9.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.15.apk -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.10.zip -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.16.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
-- `Kino-Windows-1.9.zip` — `c28033c57bee4e1d36f7af83ef6a09e925c4a83f3333760e94c2c0598e412869`
-- `Kino-TV-2.15.apk` — `269fe2b112aac8491c5a31c59bd917ede81e3727c630aecaebafcbb0550b4e10`
+- `Kino-Windows-1.10.zip` — `4bcc1847969496088807e88c61837968c719ee3901e352a6888bd79643a2d552`
+- `Kino-TV-2.16.apk` — `dbb39ca319534ce8e057327157f32752aa04350bf9e29fda289edea3be68c807`
 
 ---
 
@@ -179,7 +181,9 @@ Known SHA-256 values:
 
 ### ما الذي تحصل عليه
 
-- **كينو سينك (مزامنة محلية بدون سحابة):** أبقِ **المفضلة وتقدّم المشاهدة والقنوات الأخيرة وتخصيص المجموعات وبعض الإعدادات** متزامنة بين كمبيوتر ويندوز وهاتفك وجهازك اللوحي وتلفزيون أندرويد — مباشرة عبر شبكة الواي فاي الخاصة بك، بدون حساب وبدون سيرفر سحابي. فعّلها من **الإعدادات ← Kino Sync** على كل جهاز؛ يعرض جهاز رمزًا من 6 أرقام (صالح دقيقتين) والجهاز الآخر ينضم بهذا الرمز. ازوِج كل زوج أجهزة مرة واحدة (الكمبيوتر↔الهاتف، الكمبيوتر↔التلفزيون، الكمبيوتر↔الجهاز اللوحي، الهاتف↔التلفزيون…). كل شيء مشفّر من الطرف إلى الطرف بمفاتيح تُنشأ عند الازدواج، والحذف ينتقل أيضًا، والمزامنة محصورة بنفس المزوّد (السيرفر + اسم المستخدم) فلا تختلط مزوّدات مختلفة أبدًا. تُكتب نسخة احتياطية قبل أول تفعيل للمزامنة، ولا يتغيّر شيء إن لم تفعّلها، وتعرض **تشخيص المزامنة** الأجهزة والتغييرات المعلّقة وآخر مزامنة والمرسل والمستلم والأخطاء الأخيرة — ولا تعرض بيانات دخولك أبدًا. يجب أن يكون كينو مفتوحًا على الجهازين على نفس شبكة الواي فاي للمزامنة. *مزامنة كينو متوفرة في ويندوز 1.8 وأندرويد 2.14 وما بعده (وأحدث نسخة لأندرويد هي 2.15، وأحدث نسخة لويندوز هي 1.9).*
+- **كينو سينك (مزامنة محلية بدون سحابة):** أبقِ **المفضلة وتقدّم المشاهدة والقنوات الأخيرة وتخصيص المجموعات وبعض الإعدادات** متزامنة بين كمبيوتر ويندوز وهاتفك وجهازك اللوحي وتلفزيون أندرويد — مباشرة عبر شبكة الواي فاي الخاصة بك، بدون حساب وبدون سيرفر سحابي. فعّلها من **الإعدادات ← Kino Sync** على كل جهاز؛ يعرض جهاز رمزًا من 6 أرقام (صالح دقيقتين) والجهاز الآخر ينضم بهذا الرمز. ازوِج كل زوج أجهزة مرة واحدة (الكمبيوتر↔الهاتف، الكمبيوتر↔التلفزيون، الكمبيوتر↔الجهاز اللوحي، الهاتف↔التلفزيون…). كل شيء مشفّر من الطرف إلى الطرف بمفاتيح تُنشأ عند الازدواج، والحذف ينتقل أيضًا، والمزامنة محصورة بنفس المزوّد (السيرفر + اسم المستخدم) فلا تختلط مزوّدات مختلفة أبدًا. تُكتب نسخة احتياطية قبل أول تفعيل للمزامنة، ولا يتغيّر شيء إن لم تفعّلها، وتعرض **تشخيص المزامنة** الأجهزة والتغييرات المعلّقة وآخر مزامنة والمرسل والمستلم والأخطاء الأخيرة — ولا تعرض بيانات دخولك أبدًا. يجب أن يكون كينو مفتوحًا على الجهازين على نفس شبكة الواي فاي للمزامنة. *مزامنة كينو متوفرة في ويندوز 1.8 وأندرويد 2.14 وما بعده (وأحدث نسخة لأندرويد هي 2.16، وأحدث نسخة لويندوز هي 1.10).*
+- **إصلاح في 2.16 / ويندوز 1.10 — استكمال المشاهدة عند قِدَم المكتبة:** الحلقات التي شاهدتها على جهاز آخر تظهر الآن في **استكمال المشاهدة** حتى لو لم يكن ذلك المسلسل موجودًا في قائمة الأفلام والمسلسلات المحلية على هذا الجهاز (مثل مكتبة قديمة على التلفزيون أو الكمبيوتر لم تُحدَّث منذ إضافة المسلسل). يجلب كينو تفاصيل المسلسل مباشرة برقمه، ويضيف الحلقة، ويطبّق التقدّم، ويعرض البوستر المجلوب؛ ولا يعيد المحاولة باستمرار للمسلسلات التي حذفها المزوّد.
+- **جدولة تحديث قائمة التشغيل:** من **الإعدادات ← تحديث قائمة التشغيل** اختر **إيقاف** أو **عند بدء التطبيق** أو **كل 6 أو 12 أو 24 ساعة** (الافتراضي 24 ساعة). يحدّث كينو قائمة الأفلام والمسلسلات في الخلفية وفق هذا الجدول ولا يحدّث أثناء التشغيل؛ وتُحمَّل قنوات البث المباشر على أندرويد من جديد في كل مرة يُفتح فيها التطبيق. ويظل زر **تحديث المكتبة** يعمل في أي وقت.
 - **إصلاح في ويندوز 1.9 — استكمال المشاهدة على الكمبيوتر:** الحلقات التي شاهدتها على الهاتف أو الجهاز اللوحي أو التلفزيون تظهر الآن في **استكمال المشاهدة** على ويندوز حتى لو لم تفتح هذا المسلسل على الكمبيوتر من قبل. كانت نسخة 1.8 تترك تقدّم حلقات المسلسلات التي لم تُفتح على الكمبيوتر في «في انتظار محتوى مطابق»؛ ونسخة 1.9 تجلب قائمة حلقات المسلسل تلقائيًا وتضيف التقدّم إلى استكمال المشاهدة.
 - **إصلاح في أندرويد 2.15 — استكمال المشاهدة على أندرويد:** الحلقات التي شاهدتها على الهاتف أو الجهاز اللوحي أو التلفزيون أو الكمبيوتر تظهر الآن في **استكمال المشاهدة** على أندرويد حتى لو لم تفتح ذلك المسلسل على ذلك الجهاز من قبل — يجلب كينو قائمة حلقات المسلسل في الخلفية ويطبّق التقدّم. كما تعرض بطاقات استكمال المشاهدة بوستر المسلسل أو غلاف الفيلم للعناصر المزامنة.
 - **تقييم الأفلام والمسلسلات على البطاقات:** يظهر تقييم المزوّد الآن على الزاوية العلوية لبطاقة كل فيلم ومسلسل (مثل ★ 7.5)، مقرّبًا إلى رقم عشري واحد.
@@ -190,7 +194,7 @@ Known SHA-256 values:
 - **البحث الذكي:** تظهر النتائج أثناء الكتابة، ولم تعد الأخطاء الإملائية الصغيرة تخفي عنوانًا — «harry poter» يجد Harry Potter و«game of trones» يجد Game of Thrones. ويفهم العربية والإنجليزية: تُطبَّع الحروف (ة/ه، ى/ي، والتشكيل والتطويل والأرقام العربية)، لذا «قصه حب» تجد قصة حب.
 - **إدارة المجموعات والترتيب:** افتح **الإعدادات ← المجموعات والترتيب ← إدارة المجموعات** للبث المباشر أو الأفلام أو المسلسلات لتجعل مجموعات المزوّد كما تريد — **أعد ترتيبها** (اسحب المقبض على شاشة اللمس، أو ركّز على الصف واستخدم **تحريك لأعلى / تحريك لأسفل** من الريموت)، و**ثبّت** المجموعات في الأعلى، و**أخفِ** ما لا تشاهده، و**أعد تسميتها** محليًا. **ابحث في المجموعات** في القوائم الطويلة، وفعّل **إخفاء المجموعات الفارغة**، واستخدم **الأكثر استخدامًا** — يتذكّر كينو المجموعات التي تفتحها وزر **تثبيت الأكثر استخدامًا** يثبّت أعلاها بلمسة واحدة. وزر **إعادة ترتيب المزوّد الأصلي** يعيد القائمة الأصلية. تُحفظ تغييراتك على هذا الجهاز لكل مزوّد وقسم، وتبقى بعد تحديث قائمة التشغيل (تنضم مجموعات المزوّد الجديدة إلى نهاية ترتيبك)، ولا تعدّل قائمة تشغيل المزوّد أبدًا؛ وتُتتبَّع المجموعات بمعرّف التصنيف الثابت لدى المزوّد (وفي M3U: `group-title`).
 - **الترتيب داخل المجموعات:** اختر **ترتيب المزوّد** أو **أبجديًا** أو **الأعلى تقييمًا** أو **الأحدث** أو **الأقدم** للأفلام والمسلسلات داخل كل مجموعة. والترتيب الذي يحتاج تقييمات أو تواريخ يظهر فقط عندما يوفّرها المزوّد فعلًا — ولا يخترع كينو تقييمات أو أنواعًا أو سنوات أو تواريخ.
-- **مكتبة محدَّثة دائمًا:** يحدّث كينو فهرس البحث تلقائيًا كل يوم، فتظهر الأفلام والمسلسلات المضافة حديثًا في البحث دون تحديث يدوي. ويستبدل التحديث تصنيفًا واحدًا من المزوّد في كل مرة، فتبقى المكتبة القديمة قابلة للبحث ويبقى التلفزيون سريعًا أثناء عمله، ويكمل التحديث المنقطع من حيث توقّف.
+- **مكتبة محدَّثة دائمًا:** يحدّث كينو فهرس البحث تلقائيًا وفق الجدول الذي تختاره من **الإعدادات ← تحديث قائمة التشغيل** (كل 24 ساعة افتراضيًا، أو عند بدء التطبيق، أو كل 6 أو 12 ساعة؛ و«إيقاف» يُبقي قائمتك المحفوظة حتى تضغط **تحديث المكتبة**)، فتظهر الأفلام والمسلسلات المضافة حديثًا في البحث دون تحديث يدوي. ويستبدل التحديث تصنيفًا واحدًا من المزوّد في كل مرة، فتبقى المكتبة القديمة قابلة للبحث ويبقى التلفزيون سريعًا أثناء عمله، ويكمل التحديث المنقطع من حيث توقّف.
 - **واجهة الهاتف** على أندرويد: اختر **الإعدادات ← Screen layout ← Phone layout** للحصول على واجهة لمس كاملة في الوضع الطولي أو الأفقي، مع شريط تبويبات سفلي، ومشغّل ملء الشاشة، والسحب لأعلى/لأسفل على الجانب الأيمن للصوت وعلى الجانب الأيسر للسطوع، والضغط المزدوج على نصف الشاشة الأيسر/الأيمن للتقديم أو التأخير 10 ثوانٍ. يبقى تخطيط التلفزيون هو الافتراضي. وتعمل نفس حركات اللمس (سحب الصوت/السطوع، والضغط المزدوج للتقديم/التأخير، والضغط لإظهار الأدوات) والأزرار القابلة للمس أيضًا في **تخطيط التلفزيون** على الشاشات التي تدعم اللمس.
 - **اسحب شريط التقدم:** في مشغّل تخطيط التلفزيون اضغط مرة واحدة لإظهار أدوات التحكم ثم اسحب على شريط التقدم للانتقال إلى أي مكان في الفيلم أو المسلسل. والتشغيل بملء الشاشة يخفي أزرار النظام في الهاتف والجهاز اللوحي.
 - **الأسماء الكاملة عند التركيز:** مجموعات المزوّد وأسماء القنوات المقطوعة تعرض الآن النص الكامل في بطاقة بجانب العنصر عند انتقال مؤشر الريموت إليه — دون الضغط على OK.
@@ -223,7 +227,7 @@ Known SHA-256 values:
 
 ### التثبيت على ويندوز
 
-1. نزّل `Kino-Windows-1.9.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
+1. نزّل `Kino-Windows-1.10.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
 2. شغّل `kino.exe` من داخل المجلد. لا تنقل `kino.exe` بعيدًا عن مجلد `_internal`.
 3. قد يعرض Windows SmartScreen تحذيرًا لأن الملف غير موقّع رقميًا: اختر **More info** ثم **Run anyway**.
 4. أدخل بيانات Xtream Codes (السيرفر، اسم المستخدم، كلمة المرور) أو رابط قائمة M3U، ثم اختر **Save & connect**.
@@ -232,7 +236,7 @@ Known SHA-256 values:
 
 ### التثبيت على أندرويد تي في / جوجل تي في / الهاتف
 
-1. انسخ `Kino-TV-2.15.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
+1. انسخ `Kino-TV-2.16.apk` إلى الجهاز (فلاشة USB أو هاتف أو تطبيق تنزيل).
 2. افتح ملف APK واسمح بـ **تثبيت تطبيقات غير معروفة** لمدير الملفات أو المتصفح الذي تستخدمه.
 3. ثبّت التطبيق وافتحه.
 4. على الهاتف افتح **الإعدادات ← Screen layout** واختر **Phone layout** (يبدأ التطبيق بتخطيط التلفزيون حتى تغيّره، ويُحفظ اختيارك).
@@ -241,7 +245,7 @@ Known SHA-256 values:
 أو ثبّته عبر ADB:
 
 ```bash
-adb install -r Kino-TV-2.15.apk
+adb install -r Kino-TV-2.16.apk
 ```
 
 تطبيق أندرويد ينزّل تحديثاته بنفسه، ولا يحتاج إلى متصفح على الجهاز.
@@ -315,17 +319,17 @@ adb install -r Kino-TV-2.15.apk
 ### التحقق من الملفات (اختياري)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.9.zip -Algorithm SHA256
-Get-FileHash .\Kino-TV-2.15.apk -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.10.zip -Algorithm SHA256
+Get-FileHash .\Kino-TV-2.16.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
-- `Kino-Windows-1.9.zip` — `c28033c57bee4e1d36f7af83ef6a09e925c4a83f3333760e94c2c0598e412869`
-- `Kino-TV-2.15.apk` — `269fe2b112aac8491c5a31c59bd917ede81e3727c630aecaebafcbb0550b4e10`
+- `Kino-Windows-1.10.zip` — `4bcc1847969496088807e88c61837968c719ee3901e352a6888bd79643a2d552`
+- `Kino-TV-2.16.apk` — `dbb39ca319534ce8e057327157f32752aa04350bf9e29fda289edea3be68c807`
 
 </div>
 
 ---
 
-Version 2.15 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.15) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)
+Version 2.16 · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.16) · [All releases](https://github.com/adhamelzamel1-hash/Kino/releases)

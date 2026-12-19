@@ -15,7 +15,7 @@
 
 | Platform · المنصة | File · الملف | Notes · ملاحظات |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | [Kino-Windows-1.8.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.14/Kino-Windows-1.8.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. Adds **Kino Sync**. |
+| **Windows 10/11 (64-bit)** | [Kino-Windows-1.9.zip](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.14/Kino-Windows-1.9.zip) | ~250 MB zip · ~555 MB extracted. VLC and FFmpeg included. Adds **Kino Sync**; 1.9 fixes synced episodes missing from PC **Continue watching**. |
 | **Android TV 9+ / phone** | [Kino-TV-2.14.apk](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.14/Kino-TV-2.14.apk) | ~13 MB. TV layout with a D-pad remote, or switch to Phone layout in Settings for touch. |
 
 [SHA-256 checksums](https://github.com/adhamelzamel1-hash/Kino/releases/download/v2.14/SHA256SUMS.txt) · [Release notes](https://github.com/adhamelzamel1-hash/Kino/releases/tag/v2.14)
@@ -26,7 +26,8 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 
 ### What you get
 
-- **Kino Sync (local, no cloud):** keep your **favourites, watch progress, recent live channels, group customisation and a few settings** in step between your Windows PC and your Android phone, tablet and TV — directly over your own Wi‑Fi, with no account and no cloud server. Turn it on in **Settings → Kino Sync** on each device; one device shows a 6-digit code (valid 2 minutes) and the other joins with that code. Pair each pair of devices once (PC↔phone, PC↔TV, PC↔tablet, phone↔TV…). Everything is encrypted end-to-end with keys created at pairing, deletions propagate too, and sync stays scoped to the same provider (server + username) so different providers never mix. A backup is written before sync is first turned on, nothing changes if you never enable it, and **Sync Diagnostics** shows devices, pending changes, last sync, records sent/received and recent errors — never your credentials. Both devices need Kino open on the same Wi‑Fi to sync. *Windows 1.8 adds Kino Sync; on Android it is in 2.14.*
+- **Kino Sync (local, no cloud):** keep your **favourites, watch progress, recent live channels, group customisation and a few settings** in step between your Windows PC and your Android phone, tablet and TV — directly over your own Wi‑Fi, with no account and no cloud server. Turn it on in **Settings → Kino Sync** on each device; one device shows a 6-digit code (valid 2 minutes) and the other joins with that code. Pair each pair of devices once (PC↔phone, PC↔TV, PC↔tablet, phone↔TV…). Everything is encrypted end-to-end with keys created at pairing, deletions propagate too, and sync stays scoped to the same provider (server + username) so different providers never mix. A backup is written before sync is first turned on, nothing changes if you never enable it, and **Sync Diagnostics** shows devices, pending changes, last sync, records sent/received and recent errors — never your credentials. Both devices need Kino open on the same Wi‑Fi to sync. *Windows 1.8 adds Kino Sync (1.9 is the latest Windows build); on Android it is in 2.14.*
+- **Fixed in Windows 1.9 — Continue watching on the PC:** episodes you watched on your phone, tablet or TV now appear in **Continue watching** on Windows even if you never opened that series on the PC before. 1.8 left progress for episodes of series it had not opened under "Waiting for matching content"; 1.9 fetches the series' episode list automatically and adds the progress to Continue watching.
 - **Live TV** with provider groups, search, favourites, recent channels, and fast channel switching — with **Previous / Next channel** buttons in the player (and Up/Down on the TV remote, wrapping around the list).
 - **Smooth, continuous live playback:** live channels use a separate connection from library and guide downloads, and Kino reconnects automatically when a live stream drops — tap the message card to retry the channel you are watching.
 - **TV guide** from the provider's XMLTV feed: the current programme and progress on every live channel, plus NOW / next on Windows and Android TV. **Off by default on Android** — turn it on in **Settings → Program guide (EPG)** when you want programme listings.
@@ -67,7 +68,7 @@ Kino is free: no subscriptions, ads, or paid tiers. Downloads and updates are ho
 
 ### Install on Windows
 
-1. Download `Kino-Windows-1.8.zip` and extract the **whole** folder somewhere permanent.
+1. Download `Kino-Windows-1.9.zip` and extract the **whole** folder somewhere permanent.
 2. Run `kino.exe` from inside that folder. Keep `kino.exe` together with its `_internal` folder.
 3. Windows SmartScreen may warn because the build is not code-signed: choose **More info → Run anyway**.
 4. Enter your Xtream Codes server, username, and password — or paste an M3U playlist URL — then choose **Save & connect**.
@@ -159,13 +160,13 @@ Both apps check the latest GitHub release:
 ### Verify the download (optional)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.8.zip -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.9.zip -Algorithm SHA256
 Get-FileHash .\Kino-TV-2.14.apk -Algorithm SHA256
 ```
 
 Known SHA-256 values:
 
-- `Kino-Windows-1.8.zip` — `9e35d62b62f990d1cca4622c4519eacddfcd6036db9059fbef3eed982cd3edad`
+- `Kino-Windows-1.9.zip` — `c28033c57bee4e1d36f7af83ef6a09e925c4a83f3333760e94c2c0598e412869`
 - `Kino-TV-2.14.apk` — `46f7fec432c0d04ecbfffc85c94e1e7fd5849e4655ae6a19d71b1e1e3eb3bacd`
 
 ---
@@ -176,7 +177,8 @@ Known SHA-256 values:
 
 ### ما الذي تحصل عليه
 
-- **كينو سينك (مزامنة محلية بدون سحابة):** أبقِ **المفضلة وتقدّم المشاهدة والقنوات الأخيرة وتخصيص المجموعات وبعض الإعدادات** متزامنة بين كمبيوتر ويندوز وهاتفك وجهازك اللوحي وتلفزيون أندرويد — مباشرة عبر شبكة الواي فاي الخاصة بك، بدون حساب وبدون سيرفر سحابي. فعّلها من **الإعدادات ← Kino Sync** على كل جهاز؛ يعرض جهاز رمزًا من 6 أرقام (صالح دقيقتين) والجهاز الآخر ينضم بهذا الرمز. ازوِج كل زوج أجهزة مرة واحدة (الكمبيوتر↔الهاتف، الكمبيوتر↔التلفزيون، الكمبيوتر↔الجهاز اللوحي، الهاتف↔التلفزيون…). كل شيء مشفّر من الطرف إلى الطرف بمفاتيح تُنشأ عند الازدواج، والحذف ينتقل أيضًا، والمزامنة محصورة بنفس المزوّد (السيرفر + اسم المستخدم) فلا تختلط مزوّدات مختلفة أبدًا. تُكتب نسخة احتياطية قبل أول تفعيل للمزامنة، ولا يتغيّر شيء إن لم تفعّلها، وتعرض **تشخيص المزامنة** الأجهزة والتغييرات المعلّقة وآخر مزامنة والمرسل والمستلم والأخطاء الأخيرة — ولا تعرض بيانات دخولك أبدًا. يجب أن يكون كينو مفتوحًا على الجهازين على نفس شبكة الواي فاي للمزامنة. *مزامنة كينو متوفرة في ويندوز 1.8 وأندرويد 2.14.*
+- **كينو سينك (مزامنة محلية بدون سحابة):** أبقِ **المفضلة وتقدّم المشاهدة والقنوات الأخيرة وتخصيص المجموعات وبعض الإعدادات** متزامنة بين كمبيوتر ويندوز وهاتفك وجهازك اللوحي وتلفزيون أندرويد — مباشرة عبر شبكة الواي فاي الخاصة بك، بدون حساب وبدون سيرفر سحابي. فعّلها من **الإعدادات ← Kino Sync** على كل جهاز؛ يعرض جهاز رمزًا من 6 أرقام (صالح دقيقتين) والجهاز الآخر ينضم بهذا الرمز. ازوِج كل زوج أجهزة مرة واحدة (الكمبيوتر↔الهاتف، الكمبيوتر↔التلفزيون، الكمبيوتر↔الجهاز اللوحي، الهاتف↔التلفزيون…). كل شيء مشفّر من الطرف إلى الطرف بمفاتيح تُنشأ عند الازدواج، والحذف ينتقل أيضًا، والمزامنة محصورة بنفس المزوّد (السيرفر + اسم المستخدم) فلا تختلط مزوّدات مختلفة أبدًا. تُكتب نسخة احتياطية قبل أول تفعيل للمزامنة، ولا يتغيّر شيء إن لم تفعّلها، وتعرض **تشخيص المزامنة** الأجهزة والتغييرات المعلّقة وآخر مزامنة والمرسل والمستلم والأخطاء الأخيرة — ولا تعرض بيانات دخولك أبدًا. يجب أن يكون كينو مفتوحًا على الجهازين على نفس شبكة الواي فاي للمزامنة. *مزامنة كينو متوفرة في ويندوز 1.8 وأندرويد 2.14 (وأحدث نسخة لويندوز هي 1.9).*
+- **إصلاح في ويندوز 1.9 — استكمال المشاهدة على الكمبيوتر:** الحلقات التي شاهدتها على الهاتف أو الجهاز اللوحي أو التلفزيون تظهر الآن في **استكمال المشاهدة** على ويندوز حتى لو لم تفتح هذا المسلسل على الكمبيوتر من قبل. كانت نسخة 1.8 تترك تقدّم حلقات المسلسلات التي لم تُفتح على الكمبيوتر في «في انتظار محتوى مطابق»؛ ونسخة 1.9 تجلب قائمة حلقات المسلسل تلقائيًا وتضيف التقدّم إلى استكمال المشاهدة.
 - **بث مباشر** مع مجموعات المزوّد، والبحث، والمفضلة، والقنوات الأخيرة، وتنقّل سريع بين القنوات — مع زرّي **السابق / التالي** في المشغّل (وأعلى/أسفل في ريموت التلفزيون، مع العودة من آخر قناة إلى أولها).
 - **بث مباشر مستمر وسلس:** القنوات المباشرة تستخدم اتصالًا منفصلًا عن تحميل المكتبة والدليل، ويعيد كينو الاتصال تلقائيًا عند انقطاع البث — واضغط على رسالة الخطأ لإعادة المحاولة على القناة التي تشاهدها.
 - **دليل البرامج** من ملف XMLTV الخاص بالمزوّد: البرنامج الحالي ونسبة تقدّمه على كل قناة مباشرة، مع NOW / التالي على ويندوز وأندرويد تي في. **مغلق افتراضيًا على أندرويد** — فعّله من **الإعدادات ← Program guide (EPG)** عندما تريد دليل البرامج.
@@ -217,7 +219,7 @@ Known SHA-256 values:
 
 ### التثبيت على ويندوز
 
-1. نزّل `Kino-Windows-1.8.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
+1. نزّل `Kino-Windows-1.9.zip` وفك ضغط **المجلد كاملًا** في مكان ثابت.
 2. شغّل `kino.exe` من داخل المجلد. لا تنقل `kino.exe` بعيدًا عن مجلد `_internal`.
 3. قد يعرض Windows SmartScreen تحذيرًا لأن الملف غير موقّع رقميًا: اختر **More info** ثم **Run anyway**.
 4. أدخل بيانات Xtream Codes (السيرفر، اسم المستخدم، كلمة المرور) أو رابط قائمة M3U، ثم اختر **Save & connect**.
@@ -309,13 +311,13 @@ adb install -r Kino-TV-2.14.apk
 ### التحقق من الملفات (اختياري)
 
 ```powershell
-Get-FileHash .\Kino-Windows-1.8.zip -Algorithm SHA256
+Get-FileHash .\Kino-Windows-1.9.zip -Algorithm SHA256
 Get-FileHash .\Kino-TV-2.14.apk -Algorithm SHA256
 ```
 
 قيم SHA-256 المعروفة:
 
-- `Kino-Windows-1.8.zip` — `9e35d62b62f990d1cca4622c4519eacddfcd6036db9059fbef3eed982cd3edad`
+- `Kino-Windows-1.9.zip` — `c28033c57bee4e1d36f7af83ef6a09e925c4a83f3333760e94c2c0598e412869`
 - `Kino-TV-2.14.apk` — `46f7fec432c0d04ecbfffc85c94e1e7fd5849e4655ae6a19d71b1e1e3eb3bacd`
 
 </div>
